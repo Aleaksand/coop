@@ -10,7 +10,7 @@
       --panel: rgba(13, 20, 36, 0.94);
       --border: rgba(56, 189, 248, 0.35);
       --p1: #38bdf8;
-      --p2: #f59e0b;
+      --p2: #fb923c;
       --danger: #f43f5e;
       --ok: #10b981;
       --gold: #fbbf24;
@@ -51,9 +51,9 @@
       display: flex;
       align-items: center;
       justify-content: center;
-      background: radial-gradient(circle at center, rgba(15, 23, 42, 0.84), rgba(5, 8, 16, 0.97));
+      background: radial-gradient(circle at center, rgba(15, 23, 42, 0.85), rgba(5, 8, 16, 0.97));
       z-index: 30;
-      padding: 14px;
+      padding: 12px;
       backdrop-filter: blur(6px);
       overflow-y: auto;
     }
@@ -62,7 +62,7 @@
 
     .card {
       width: 100%;
-      max-width: 490px;
+      max-width: 480px;
       background: var(--panel);
       border: 1px solid var(--border);
       border-radius: 20px;
@@ -76,7 +76,7 @@
       font-size: clamp(22px, 4.2vw, 32px);
       font-weight: 900;
       letter-spacing: 1px;
-      background: linear-gradient(90deg, #38bdf8, #fbbf24, #f43f5e);
+      background: linear-gradient(90deg, #38bdf8, #fb923c, #f43f5e);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       margin-bottom: 4px;
@@ -88,18 +88,8 @@
       margin-bottom: 14px;
     }
 
-    .btn-col {
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .btn-row {
-      display: flex;
-      gap: 8px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
+    .btn-col { display: flex; flex-direction: column; gap: 9px; }
+    .btn-row { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; }
 
     .btn {
       border: none;
@@ -115,7 +105,6 @@
       justify-content: center;
       gap: 7px;
     }
-
     .btn:active { transform: scale(0.96); }
     .btn:disabled { opacity: 0.42; cursor: not-allowed; transform: none; }
 
@@ -123,31 +112,23 @@
       background: linear-gradient(135deg, #0284c7, #2563eb);
       box-shadow: 0 5px 18px rgba(37, 99, 235, 0.4);
     }
-
     .btn-green {
       background: linear-gradient(135deg, #059669, #10b981);
       box-shadow: 0 5px 18px rgba(16, 185, 129, 0.35);
     }
-
     .btn-amber {
-      background: linear-gradient(135deg, #d97706, #f59e0b);
-      box-shadow: 0 5px 18px rgba(245, 158, 11, 0.35);
+      background: linear-gradient(135deg, #d97706, #fb923c);
+      box-shadow: 0 5px 18px rgba(251, 146, 60, 0.35);
     }
-
     .btn-ghost {
       background: rgba(148, 163, 184, 0.14);
       border: 1px solid rgba(148, 163, 184, 0.28);
       color: #e2e8f0;
     }
-
-    .btn-sm {
-      padding: 8px 12px;
-      font-size: 12px;
-      border-radius: 10px;
-    }
+    .btn-sm { padding: 8px 12px; font-size: 12px; border-radius: 10px; }
 
     .code-box {
-      font-size: 40px;
+      font-size: 38px;
       font-weight: 900;
       letter-spacing: 10px;
       padding: 10px 14px;
@@ -163,81 +144,74 @@
       width: 100%;
       font-size: 32px;
       font-weight: 900;
-      letter-spacing: 12px;
+      letter-spacing: 10px;
       text-align: center;
+      text-transform: uppercase;
       padding: 10px;
       margin: 8px 0 10px;
       border-radius: 14px;
       background: rgba(2, 6, 23, 0.9);
-      border: 2px solid rgba(245, 158, 11, 0.6);
-      color: #fbbf24;
+      border: 2px solid rgba(251, 146, 60, 0.65);
+      color: #fb923c;
       outline: none;
       user-select: text;
       -webkit-user-select: text;
     }
-
     .code-input:focus {
-      border-color: #fbbf24;
-      box-shadow: 0 0 18px rgba(245, 158, 11, 0.3);
+      border-color: #fb923c;
+      box-shadow: 0 0 18px rgba(251, 146, 60, 0.3);
     }
 
-    /* Статус каналов связи */
+    /* Статус каналов связи в лобби */
     .net-dots {
       display: flex;
       justify-content: center;
       flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 10px;
+      gap: 6px;
+      margin-bottom: 8px;
     }
-
     .net-dot-item {
       display: inline-flex;
       align-items: center;
       gap: 5px;
       font-size: 11px;
       font-weight: 700;
-      padding: 4px 9px;
+      padding: 4px 8px;
       border-radius: 999px;
       background: rgba(15, 23, 42, 0.85);
       border: 1px solid rgba(148, 163, 184, 0.2);
       color: #cbd5e1;
     }
-
-    .led {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #64748b;
-    }
+    .led { width: 8px; height: 8px; border-radius: 50%; background: #64748b; }
     .led.wait { background: #fbbf24; box-shadow: 0 0 6px #fbbf24; }
     .led.ok { background: #10b981; box-shadow: 0 0 8px #10b981; }
     .led.err { background: #f43f5e; }
 
-    .diag-log {
+    .p2p-status-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
       font-size: 12px;
       font-weight: 700;
       color: #bae6fd;
-      background: rgba(2, 6, 23, 0.72);
-      border: 1px solid rgba(56, 189, 248, 0.25);
-      border-radius: 10px;
-      padding: 7px 10px;
+      background: rgba(2, 6, 23, 0.78);
+      border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 11px;
+      padding: 8px 10px;
       margin-bottom: 12px;
-      min-height: 32px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
+      text-align: left;
     }
-    .diag-log.ok { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.45); }
-    .diag-log.err { color: #fda4af; border-color: rgba(244, 63, 94, 0.45); }
+    .p2p-status-bar.ok { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.55); }
+    .p2p-status-bar.warn { color: #fde68a; border-color: rgba(245, 158, 11, 0.55); }
+    .p2p-status-bar.err { color: #fda4af; border-color: rgba(244, 63, 94, 0.55); }
 
-    /* Офлайн / Прямое подключение */
     .manual-box {
       margin-top: 10px;
       border-top: 1px solid rgba(148, 163, 184, 0.2);
       padding-top: 10px;
       text-align: left;
     }
-
     .manual-box summary {
       font-size: 12px;
       font-weight: 700;
@@ -246,12 +220,9 @@
       text-align: center;
       list-style: none;
     }
-
-    .manual-box summary:hover { color: #e2e8f0; }
-
     .manual-area {
       width: 100%;
-      height: 54px;
+      height: 52px;
       margin: 6px 0;
       padding: 6px 8px;
       border-radius: 8px;
@@ -265,7 +236,7 @@
       -webkit-user-select: text;
     }
 
-    /* HUD */
+    /* ==================== ЧИСТЫЙ НЕПЕРЕКРЫВАЮЩИЙСЯ HUD ==================== */
     #hud {
       position: fixed;
       inset: 0;
@@ -273,175 +244,186 @@
       z-index: 10;
     }
 
-    .hud-top {
+    .hud-bar {
       position: absolute;
-      top: 8px;
-      left: 12px;
-      right: 12px;
+      top: max(8px, env(safe-area-inset-top));
+      left: max(8px, env(safe-area-inset-left));
+      right: max(8px, env(safe-area-inset-right));
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .hud-left {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+      flex: 0 0 auto;
+    }
+
+    .player-mini {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.86);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 9px;
+      padding: 3px 7px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+    .dot { width: 8px; height: 8px; border-radius: 50%; flex-shrink: 0; }
+    .hp-mini-track {
+      width: clamp(42px, 10vw, 72px);
+      height: 6px;
+      background: rgba(0, 0, 0, 0.65);
+      border-radius: 99px;
+      overflow: hidden;
+    }
+    .hp-mini-fill { height: 100%; border-radius: 99px; transition: width 0.1s linear; }
+
+    .hud-center {
+      flex: 1 1 auto;
+      min-width: 0;
       display: flex;
       flex-direction: column;
       align-items: center;
-      gap: 5px;
+      gap: 4px;
+    }
+
+    .wave-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(15, 23, 42, 0.88);
+      border: 1px solid rgba(148, 163, 184, 0.28);
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: clamp(10px, 2.5vw, 12px);
+      font-weight: 800;
+      white-space: nowrap;
+      max-width: 100%;
+      overflow: hidden;
     }
 
     .xp-wrap {
-      width: min(500px, 66vw);
-      height: 15px;
-      background: rgba(15, 23, 42, 0.85);
+      width: min(360px, 100%);
+      height: 14px;
+      background: rgba(15, 23, 42, 0.88);
       border: 1px solid rgba(251, 191, 36, 0.45);
       border-radius: 999px;
       overflow: hidden;
       position: relative;
     }
-
     .xp-fill {
       height: 100%;
       width: 0%;
       background: linear-gradient(90deg, #f59e0b, #fde047);
-      transition: width 0.15s linear;
+      transition: width 0.12s linear;
     }
-
     .xp-text {
       position: absolute;
       inset: 0;
       display: flex;
       align-items: center;
       justify-content: center;
-      font-size: 11px;
+      font-size: 10px;
       font-weight: 800;
       color: #fff;
       text-shadow: 0 1px 3px #000;
     }
 
-    .wave-badge {
-      display: flex;
-      align-items: center;
-      gap: 9px;
-      background: rgba(15, 23, 42, 0.84);
-      border: 1px solid rgba(148, 163, 184, 0.28);
-      padding: 3px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 800;
-    }
-
-    .net-badge {
-      font-size: 11px;
-      padding: 2px 7px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.2);
-      color: #6ee7b7;
-    }
-    .net-badge.relay {
-      background: rgba(245, 158, 11, 0.2);
-      color: #fde68a;
-    }
-
-    .net-retry-btn {
-      pointer-events: auto;
-      border: 1px solid rgba(251, 191, 36, 0.45);
-      background: rgba(245, 158, 11, 0.22);
-      color: #fde68a;
-      border-radius: 999px;
-      padding: 1px 6px;
-      font-size: 11px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-
     .boss-bar-wrap {
-      width: min(520px, 74vw);
+      width: min(400px, 100%);
       background: rgba(15, 23, 42, 0.92);
-      border: 2px solid rgba(244, 63, 94, 0.78);
-      border-radius: 12px;
-      padding: 4px 8px 6px;
-      box-shadow: 0 0 22px rgba(244, 63, 94, 0.35);
+      border: 2px solid rgba(244, 63, 94, 0.8);
+      border-radius: 10px;
+      padding: 3px 7px 5px;
+      box-shadow: 0 0 18px rgba(244, 63, 94, 0.35);
     }
-
     .boss-name {
-      font-size: 12px;
+      font-size: 11px;
       font-weight: 900;
-      letter-spacing: 1px;
+      letter-spacing: 0.8px;
       color: #fda4af;
       text-align: center;
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
-
     .boss-hp-track {
-      height: 11px;
+      height: 9px;
       background: rgba(0, 0, 0, 0.65);
       border-radius: 999px;
       overflow: hidden;
     }
-
     .boss-hp-fill {
       height: 100%;
       width: 100%;
       background: linear-gradient(90deg, #e11d48, #fb7185);
-      transition: width 0.1s linear;
+      transition: width 0.08s linear;
     }
 
-    .hud-corners-left {
-      position: absolute;
-      top: 8px;
-      left: 10px;
+    .hud-right {
       display: flex;
-      flex-direction: column;
       gap: 5px;
-    }
-
-    .player-mini {
-      display: flex;
-      align-items: center;
-      gap: 7px;
-      background: rgba(15, 23, 42, 0.82);
-      border: 1px solid rgba(148, 163, 184, 0.25);
-      border-radius: 10px;
-      padding: 4px 8px;
-      font-size: 11px;
-      font-weight: 800;
-    }
-
-    .dot { width: 9px; height: 9px; border-radius: 50%; }
-
-    .hp-mini-track {
-      width: 64px;
-      height: 6px;
-      background: rgba(0, 0, 0, 0.6);
-      border-radius: 99px;
-      overflow: hidden;
-    }
-
-    .hp-mini-fill { height: 100%; border-radius: 99px; transition: width 0.12s linear; }
-
-    .hud-corners-right {
-      position: absolute;
-      top: 8px;
-      right: 10px;
-      display: flex;
-      gap: 6px;
+      flex: 0 0 auto;
       pointer-events: auto;
     }
-
     .icon-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 10px;
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
       border: 1px solid rgba(148, 163, 184, 0.3);
-      background: rgba(15, 23, 42, 0.85);
+      background: rgba(15, 23, 42, 0.88);
       color: #fff;
-      font-size: 16px;
+      font-size: 15px;
       cursor: pointer;
       display: flex;
       align-items: center;
       justify-content: center;
     }
 
+    /* Компактная плашка сети строго ПОД правыми кнопками */
+    .net-pill-wrap {
+      position: absolute;
+      top: calc(max(8px, env(safe-area-inset-top)) + 44px);
+      right: max(8px, env(safe-area-inset-right));
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      pointer-events: auto;
+    }
+    .net-badge {
+      font-size: 11px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 999px;
+      background: rgba(16, 185, 129, 0.22);
+      border: 1px solid rgba(16, 185, 129, 0.45);
+      color: #6ee7b7;
+      backdrop-filter: blur(4px);
+    }
+    .net-badge.relay {
+      background: rgba(245, 158, 11, 0.22);
+      border-color: rgba(245, 158, 11, 0.5);
+      color: #fde68a;
+    }
+    .net-retry-btn {
+      border: 1px solid rgba(251, 191, 36, 0.55);
+      background: rgba(15, 23, 42, 0.9);
+      color: #fde68a;
+      border-radius: 999px;
+      padding: 3px 7px;
+      font-size: 11px;
+      font-weight: 800;
+      cursor: pointer;
+    }
+
     /* Кнопка рывка */
     #dashBtn {
       position: fixed;
-      right: max(22px, env(safe-area-inset-right));
-      bottom: max(22px, env(safe-area-inset-bottom));
+      right: max(20px, env(safe-area-inset-right));
+      bottom: max(20px, env(safe-area-inset-bottom));
       width: 86px;
       height: 86px;
       border-radius: 50%;
@@ -461,7 +443,6 @@
     }
     #dashBtn.pressed { transform: scale(0.9); }
     #dashBtn.cooldown { border-color: rgba(148, 163, 184, 0.45); box-shadow: none; }
-
     #dashCdSvg {
       position: absolute;
       inset: 0;
@@ -474,7 +455,6 @@
 
     /* Модалка улучшений */
     .upgrade-card-wrap { max-width: 760px; width: 100%; }
-
     .upgrade-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
@@ -501,15 +481,27 @@
       border-color: #fbbf24;
       box-shadow: 0 8px 22px rgba(251, 191, 36, 0.25);
     }
-    .upg-icon { font-size: 30px; line-height: 1; }
+    .upg-icon { font-size: 28px; line-height: 1; }
     .upg-name { font-size: 14px; font-weight: 800; color: #f8fafc; }
     .upg-desc { font-size: 12px; color: #cbd5e1; line-height: 1.25; }
     .upg-key { font-size: 11px; color: var(--gold); font-weight: 700; margin-top: 2px; }
 
+    .partner-status {
+      margin-top: 10px;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 6px 12px;
+      border-radius: 10px;
+      background: rgba(2, 6, 23, 0.7);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: #bae6fd;
+    }
+    .partner-status.done { color: #6ee7b7; border-color: rgba(16, 185, 129, 0.5); }
+
     /* Баннер */
     #banner {
       position: fixed;
-      top: 22%;
+      top: 24%;
       left: 50%;
       transform: translateX(-50%);
       z-index: 18;
@@ -517,26 +509,26 @@
       text-align: center;
       opacity: 0;
       transition: opacity 0.25s ease;
+      width: 90%;
     }
     #banner.show { opacity: 1; }
     #bannerTitle {
-      font-size: clamp(24px, 5vw, 42px);
+      font-size: clamp(22px, 5vw, 40px);
       font-weight: 900;
       letter-spacing: 2px;
       text-shadow: 0 4px 20px rgba(0, 0, 0, 0.85);
     }
     #bannerSub {
-      font-size: 14px;
+      font-size: 13px;
       font-weight: 700;
       color: #e2e8f0;
       text-shadow: 0 2px 10px rgba(0, 0, 0, 0.9);
     }
 
-    /* Подсказка поворота экрана */
-    #portraitHint {
-      display: none;
+    /* Авто-исчезающая подсказка поворота вверху (никогда не мешает кнопке РЫВОК) */
+    #portraitToast {
       position: fixed;
-      bottom: 8px;
+      top: 64px;
       left: 50%;
       transform: translateX(-50%);
       z-index: 40;
@@ -549,8 +541,10 @@
       font-weight: 700;
       pointer-events: none;
       white-space: nowrap;
+      opacity: 0;
+      transition: opacity 0.35s ease;
     }
-    @media (orientation: portrait) and (max-width: 768px) { #portraitHint { display: block; } }
+    #portraitToast.show { opacity: 1; }
 
     #toast {
       position: fixed;
@@ -578,45 +572,55 @@
 
   <!-- HUD -->
   <div id="hud" class="hidden">
-    <div class="hud-corners-left">
-      <div class="player-mini" id="p1Mini">
-        <span class="dot" style="background: var(--p1); box-shadow: 0 0 8px var(--p1);"></span>
-        <span>И1</span>
-        <div class="hp-mini-track"><div class="hp-mini-fill" id="p1HpBar" style="background: var(--p1); width: 100%;"></div></div>
-        <span id="p1HpTxt">100</span>
+    <div class="hud-bar">
+      <!-- Лево: HP игроков -->
+      <div class="hud-left">
+        <div class="player-mini" id="p1Mini">
+          <span class="dot" style="background: var(--p1); box-shadow: 0 0 8px var(--p1);"></span>
+          <span>И1</span>
+          <div class="hp-mini-track"><div class="hp-mini-fill" id="p1HpBar" style="background: var(--p1); width: 100%;"></div></div>
+          <span id="p1HpTxt">100</span>
+        </div>
+        <div class="player-mini hidden" id="p2Mini">
+          <span class="dot" style="background: var(--p2); box-shadow: 0 0 8px var(--p2);"></span>
+          <span>И2</span>
+          <div class="hp-mini-track"><div class="hp-mini-fill" id="p2HpBar" style="background: var(--p2); width: 100%;"></div></div>
+          <span id="p2HpTxt">100</span>
+        </div>
       </div>
-      <div class="player-mini hidden" id="p2Mini">
-        <span class="dot" style="background: var(--p2); box-shadow: 0 0 8px var(--p2);"></span>
-        <span>И2</span>
-        <div class="hp-mini-track"><div class="hp-mini-fill" id="p2HpBar" style="background: var(--p2); width: 100%;"></div></div>
-        <span id="p2HpTxt">100</span>
+
+      <!-- Центр: Волна, Враги/Босс, XP -->
+      <div class="hud-center">
+        <div class="wave-badge">
+          <span id="waveText">ВОЛНА 1</span>
+          <span style="color: var(--muted);">|</span>
+          <span id="waveProgress" style="color: var(--gold);">Враги: 0/12</span>
+        </div>
+        <div class="xp-wrap">
+          <div class="xp-fill" id="xpFill"></div>
+          <div class="xp-text" id="xpText">Ур. 1 — 0 / 10 XP</div>
+        </div>
+        <div class="boss-bar-wrap hidden" id="bossBarWrap">
+          <div class="boss-name" id="bossName">БОСС</div>
+          <div class="boss-hp-track"><div class="boss-hp-fill" id="bossHpFill"></div></div>
+        </div>
+      </div>
+
+      <!-- Право: Кнопки -->
+      <div class="hud-right">
+        <button class="icon-btn" id="fsBtn" title="На весь экран">⛶</button>
+        <button class="icon-btn" id="soundBtn" title="Звук">🔊</button>
+        <button class="icon-btn" id="exitBtn" title="В меню">✕</button>
       </div>
     </div>
 
-    <div class="hud-top">
-      <div class="xp-wrap">
-        <div class="xp-fill" id="xpFill"></div>
-        <div class="xp-text" id="xpText">Ур. 1 — 0 / 10 XP</div>
-      </div>
-      <div class="wave-badge">
-        <span id="waveText">ВОЛНА 1</span>
-        <span style="color: var(--muted);">|</span>
-        <span id="waveProgress" style="color: var(--gold);">Враги: 0/12</span>
-        <span class="net-badge hidden" id="netBadge">⚡ Wi-Fi P2P • -- мс</span>
-        <button class="net-retry-btn hidden" id="netRetryBtn" title="Переподключить Wi-Fi P2P">↻ P2P</button>
-      </div>
-      <div class="boss-bar-wrap hidden" id="bossBarWrap">
-        <div class="boss-name" id="bossName">БОСС</div>
-        <div class="boss-hp-track"><div class="boss-hp-fill" id="bossHpFill"></div></div>
-      </div>
+    <!-- Компактная плашка сети строго под правыми кнопками -->
+    <div class="net-pill-wrap hidden" id="netPillWrap">
+      <span class="net-badge" id="netBadge">⚡ --мс</span>
+      <button class="net-retry-btn hidden" id="netRetryBtn" title="Повторить Wi-Fi P2P">↻ P2P</button>
     </div>
 
-    <div class="hud-corners-right">
-      <button class="icon-btn" id="fsBtn" title="На весь экран">⛶</button>
-      <button class="icon-btn" id="soundBtn" title="Звук">🔊</button>
-      <button class="icon-btn" id="exitBtn" title="В меню">✕</button>
-    </div>
-
+    <!-- Кнопка рывка -->
     <div id="dashBtn">
       <svg id="dashCdSvg" viewBox="0 0 100 100">
         <circle cx="50" cy="50" r="46" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="6"/>
@@ -626,7 +630,7 @@
     </div>
   </div>
 
-  <!-- Баннер -->
+  <!-- Баннер волны / босса -->
   <div id="banner">
     <div id="bannerTitle">ВОЛНА 1</div>
     <div id="bannerSub">Приготовьтесь!</div>
@@ -636,11 +640,11 @@
   <div class="overlay" id="menuOverlay">
     <div class="card">
       <div class="title">НЕОНОВАЯ АРЕНА</div>
-      <div class="subtitle">Кооп-рогалик в стиле Brotato + Archero</div>
+      <div class="subtitle">Кооп-рогалик Brotato + Боссы Archero</div>
       <div class="btn-col">
         <button class="btn btn-primary" id="btnHost">📡 Создать игру (Хост)</button>
         <button class="btn btn-green" id="btnJoin">🔗 Подключиться к игре</button>
-        <button class="btn btn-amber" id="btnSolo">🎮 Играть одному</button>
+        <button class="btn btn-amber" id="btnSolo">🎮 Играть одному (Соло)</button>
       </div>
       <div style="margin-top: 12px; font-size: 12px; color: var(--muted);">
         Телефон: стик слева, рывок справа • ПК: WASD + Пробел
@@ -656,12 +660,15 @@
       <div class="code-box" id="hostCodeDisplay">----</div>
 
       <div class="net-dots">
-        <div class="net-dot-item"><span class="led wait" id="hLedEmqx"></span>Сервер 1 (EMQX)</div>
-        <div class="net-dot-item"><span class="led wait" id="hLedHive"></span>Сервер 2 (HiveMQ)</div>
-        <div class="net-dot-item"><span class="led wait" id="hLedNtfy"></span>Порт 443 (ntfy)</div>
+        <div class="net-dot-item"><span class="led wait" id="hLedEmqx"></span>EMQX</div>
+        <div class="net-dot-item"><span class="led wait" id="hLedHive"></span>HiveMQ</div>
+        <div class="net-dot-item"><span class="led wait" id="hLedNtfy"></span>ntfy.sh</div>
       </div>
 
-      <div class="diag-log" id="hostDiag">Комната создана. Ожидание второго игрока...</div>
+      <div class="p2p-status-bar" id="hostDiagBar">
+        <span id="hostDiagTxt">Ожидание второго игрока...</span>
+        <button class="btn btn-ghost btn-sm hidden" id="btnHostRetryP2P">↻ P2P</button>
+      </div>
 
       <div class="btn-col">
         <div class="btn-row">
@@ -671,14 +678,14 @@
         <button class="btn btn-ghost btn-sm" id="btnHostBack">← Назад в меню</button>
       </div>
 
-      <details class="manual-box" id="hostManual">
-        <summary>⚙️ Прямое подключение (если нет интернета)</summary>
+      <details class="manual-box">
+        <summary>⚙️ Офлайн Wi-Fi (код вручную)</summary>
         <div style="margin-top:8px;">
           <button class="btn btn-primary btn-sm" id="btnGenOffer" style="width:100%;">1. Создать код-приглашение (Offer)</button>
-          <textarea class="manual-area" id="hostOfferOut" readonly placeholder="Здесь появится код для отправки гостю..."></textarea>
+          <textarea class="manual-area" id="hostOfferOut" readonly placeholder="Здесь появится Offer для гостя..."></textarea>
           <button class="btn btn-ghost btn-sm" id="btnCopyOffer" style="width:100%; margin-bottom:6px;">📋 Копировать Offer</button>
           <textarea class="manual-area" id="hostAnswerIn" placeholder="2. Вставьте ответный код (Answer) от гостя..."></textarea>
-          <button class="btn btn-green btn-sm" id="btnApplyAnswer" style="width:100%;">3. Принять Answer и соединить</button>
+          <button class="btn btn-green btn-sm" id="btnApplyAnswer" style="width:100%;">3. Принять Answer</button>
         </div>
       </details>
     </div>
@@ -689,27 +696,30 @@
     <div class="card">
       <div class="title" style="font-size: 22px;">ПОДКЛЮЧЕНИЕ К ИГРЕ</div>
       <div class="subtitle">Введите 4-значный код с экрана хоста</div>
-      <input type="text" id="joinCodeInput" class="code-input" inputmode="numeric" maxlength="4" placeholder="0000" autocomplete="off" />
+      <input type="text" id="joinCodeInput" class="code-input" maxlength="4" placeholder="ABCD" autocomplete="off" />
 
       <div class="net-dots">
-        <div class="net-dot-item"><span class="led" id="jLedEmqx"></span>Сервер 1 (EMQX)</div>
-        <div class="net-dot-item"><span class="led" id="jLedHive"></span>Сервер 2 (HiveMQ)</div>
-        <div class="net-dot-item"><span class="led" id="jLedNtfy"></span>Порт 443 (ntfy)</div>
+        <div class="net-dot-item"><span class="led" id="jLedEmqx"></span>EMQX</div>
+        <div class="net-dot-item"><span class="led" id="jLedHive"></span>HiveMQ</div>
+        <div class="net-dot-item"><span class="led" id="jLedNtfy"></span>ntfy.sh</div>
       </div>
 
-      <div class="diag-log" id="joinDiag">Введите 4 цифры и нажмите «Подключиться»</div>
+      <div class="p2p-status-bar" id="joinDiagBar">
+        <span id="joinDiagTxt">Введите код и нажмите «Подключиться»</span>
+        <button class="btn btn-ghost btn-sm hidden" id="btnJoinRetryP2P">↻ P2P</button>
+      </div>
 
       <div class="btn-col">
         <button class="btn btn-green" id="btnConnect">🔗 Подключиться</button>
         <button class="btn btn-ghost btn-sm" id="btnJoinBack">← Назад в меню</button>
       </div>
 
-      <details class="manual-box" id="joinManual">
-        <summary>⚙️ Прямое подключение (если нет интернета)</summary>
+      <details class="manual-box">
+        <summary>⚙️ Офлайн Wi-Fi (код вручную)</summary>
         <div style="margin-top:8px;">
-          <textarea class="manual-area" id="joinOfferIn" placeholder="1. Вставьте код-приглашение (Offer) от хоста..."></textarea>
+          <textarea class="manual-area" id="joinOfferIn" placeholder="1. Вставьте Offer от хоста..."></textarea>
           <button class="btn btn-primary btn-sm" id="btnGenAnswer" style="width:100%;">2. Создать ответ (Answer)</button>
-          <textarea class="manual-area" id="joinAnswerOut" readonly placeholder="3. Скопируйте этот код и отправьте хосту..."></textarea>
+          <textarea class="manual-area" id="joinAnswerOut" readonly placeholder="3. Скопируйте Answer и отправьте хосту..."></textarea>
           <button class="btn btn-ghost btn-sm" id="btnCopyAnswer" style="width:100%;">📋 Копировать Answer</button>
         </div>
       </details>
@@ -722,7 +732,7 @@
       <div class="title" style="font-size: 24px;">НОВЫЙ УРОВЕНЬ!</div>
       <div class="subtitle" id="upgradeSubtitle">Выберите одно из трёх усилений</div>
       <div class="upgrade-grid" id="upgradeGrid"></div>
-      <div class="diag-log hidden" id="upgradeWait" style="margin-top: 12px; margin-bottom: 0;">Напарник выбирает улучшение...</div>
+      <div class="partner-status hidden" id="partnerStatus">Ждём напарника...</div>
     </div>
   </div>
 
@@ -730,7 +740,7 @@
   <div class="overlay hidden" id="endOverlay">
     <div class="card">
       <div class="title" id="endTitle" style="font-size: 26px;">ИГРА ОКОНЧЕНА</div>
-      <div class="subtitle" id="endSub">Вы пали на арене</div>
+      <div class="subtitle" id="endSub">Все герои пали на арене</div>
       <div id="endStats" style="margin-bottom: 14px; font-size: 14px; color: #cbd5e1;"></div>
       <div class="btn-col">
         <button class="btn btn-primary hidden" id="btnRestart">🔄 Играть снова</button>
@@ -739,25 +749,25 @@
     </div>
   </div>
 
-  <div id="portraitHint">📱 Поверните телефон горизонтально для удобства</div>
+  <div id="portraitToast">📱 Поверните телефон горизонтально для удобства</div>
   <div id="toast">Скопировано!</div>
 
 <script>
 (() => {
   'use strict';
 
-  // ==================== 1. ВСТРОЕННЫЙ MQTT 3.1.1 OVER WEBSOCKET (С КОНТРОЛЕМ БУФЕРА) ====================
+  // ==================== 1. ЧИСТЫЙ MQTT 3.1.1 OVER WEBSOCKET (VLQ 64KB+ & ФРЕЙМИНГ) ====================
   const textEnc = new TextEncoder();
   const textDec = new TextDecoder();
 
-  function mqttVarInt(n) {
+  function encodeVLQ(len) {
     const out = [];
     do {
-      let b = n % 128;
-      n = Math.floor(n / 128);
-      if (n > 0) b |= 128;
+      let b = len % 128;
+      len = Math.floor(len / 128);
+      if (len > 0) b |= 128;
       out.push(b);
-    } while (n > 0);
+    } while (len > 0);
     return out;
   }
 
@@ -791,6 +801,7 @@
       this.pingTimer = null;
       this.subTopic = null;
       this.pktId = 1;
+      this.rxBuf = new Uint8Array(0);
     }
 
     connect(subTopic) {
@@ -799,7 +810,7 @@
       try {
         this.ws = new WebSocket(this.url, 'mqtt');
         this.ws.binaryType = 'arraybuffer';
-      } catch (e) {
+      } catch (_) {
         this.onStatus('err');
         return;
       }
@@ -808,47 +819,15 @@
         if (this.closed) return;
         const vh = concatU8([mqttStr('MQTT'), new Uint8Array([4, 2, 0, 30])]);
         const pl = mqttStr(this.clientId);
-        const rem = mqttVarInt(vh.length + pl.length);
+        const rem = encodeVLQ(vh.length + pl.length);
         this.ws.send(concatU8([new Uint8Array([0x10, ...rem]), vh, pl]));
       };
 
       this.ws.onmessage = (ev) => {
         if (this.closed || !(ev.data instanceof ArrayBuffer)) return;
-        const buf = new Uint8Array(ev.data);
-        let pos = 0;
-        while (pos < buf.length) {
-          const hdr = buf[pos++];
-          const type = hdr >> 4;
-          let mult = 1, remLen = 0, byte = 0;
-          do {
-            if (pos >= buf.length) return;
-            byte = buf[pos++];
-            remLen += (byte & 127) * mult;
-            mult *= 128;
-          } while ((byte & 128) !== 0);
-          const end = pos + remLen;
-          if (end > buf.length) return;
-
-          if (type === 2) { // CONNACK
-            this.connected = true;
-            this.onStatus('ok');
-            if (this.subTopic) this.subscribe(this.subTopic);
-            this.pingTimer = setInterval(() => {
-              if (this.ws && this.ws.readyState === 1) {
-                this.ws.send(new Uint8Array([0xC0, 0x00]));
-              }
-            }, 20000);
-          } else if (type === 3) { // PUBLISH
-            const qos = (hdr >> 1) & 3;
-            const tLen = (buf[pos] << 8) | buf[pos + 1];
-            const topic = textDec.decode(buf.subarray(pos + 2, pos + 2 + tLen));
-            let pStart = pos + 2 + tLen;
-            if (qos > 0) pStart += 2;
-            const payload = textDec.decode(buf.subarray(pStart, end));
-            this.onMessage(topic, payload);
-          }
-          pos = end;
-        }
+        const chunk = new Uint8Array(ev.data);
+        this.rxBuf = this.rxBuf.length ? concatU8([this.rxBuf, chunk]) : chunk;
+        this.drainRx();
       };
 
       this.ws.onerror = () => { if (!this.connected) this.onStatus('err'); };
@@ -859,19 +838,59 @@
       };
     }
 
+    drainRx() {
+      let pos = 0;
+      const buf = this.rxBuf;
+      while (pos < buf.length) {
+        if (pos + 2 > buf.length) break;
+        const hdr = buf[pos];
+        const type = hdr >> 4;
+        // Декодирование multi-byte VLQ Remaining Length (поддержка пакетов 64KB+)
+        let idx = pos + 1;
+        let mult = 1, remLen = 0, byte = 0, complete = false;
+        while (idx < buf.length) {
+          byte = buf[idx++];
+          remLen += (byte & 127) * mult;
+          if ((byte & 128) === 0) { complete = true; break; }
+          mult *= 128;
+          if (mult > 128 * 128 * 128) { this.rxBuf = new Uint8Array(0); return; }
+        }
+        if (!complete || idx + remLen > buf.length) break; // Ждём остаток пакета
+
+        const end = idx + remLen;
+        if (type === 2) { // CONNACK
+          this.connected = true;
+          this.onStatus('ok');
+          if (this.subTopic) this.subscribe(this.subTopic);
+          this.pingTimer = setInterval(() => {
+            if (this.ws && this.ws.readyState === 1) this.ws.send(new Uint8Array([0xC0, 0x00]));
+          }, 20000);
+        } else if (type === 3) { // PUBLISH
+          const qos = (hdr >> 1) & 3;
+          const tLen = (buf[idx] << 8) | buf[idx + 1];
+          const topic = textDec.decode(buf.subarray(idx + 2, idx + 2 + tLen));
+          let pStart = idx + 2 + tLen;
+          if (qos > 0) pStart += 2;
+          const payload = textDec.decode(buf.subarray(pStart, end));
+          this.onMessage(topic, payload);
+        }
+        pos = end;
+      }
+      this.rxBuf = pos > 0 ? buf.slice(pos) : buf;
+    }
+
     subscribe(topic) {
       if (!this.ws || this.ws.readyState !== 1) return;
       const pid = this.pktId++;
       const body = concatU8([new Uint8Array([(pid >> 8) & 0xff, pid & 0xff]), mqttStr(topic), new Uint8Array([0])]);
-      this.ws.send(concatU8([new Uint8Array([0x82, ...mqttVarInt(body.length)]), body]));
+      this.ws.send(concatU8([new Uint8Array([0x82, ...encodeVLQ(body.length)]), body]));
     }
 
-    // dropIfBusy = true для игровых кадров: если сокет занят, кадр отбрасывается без очереди!
-    publish(topic, text, dropIfBusy = false) {
+    publish(topic, text, maxBuffered = 0) {
       if (!this.connected || !this.ws || this.ws.readyState !== 1) return false;
-      if (dropIfBusy && this.ws.bufferedAmount > 0) return false;
+      if (maxBuffered > 0 && this.ws.bufferedAmount >= maxBuffered) return false;
       const body = concatU8([mqttStr(topic), textEnc.encode(text)]);
-      this.ws.send(concatU8([new Uint8Array([0x30, ...mqttVarInt(body.length)]), body]));
+      this.ws.send(concatU8([new Uint8Array([0x30, ...encodeVLQ(body.length)]), body]));
       return true;
     }
 
@@ -880,14 +899,16 @@
       this.connected = false;
       clearInterval(this.pingTimer);
       if (this.ws) { try { this.ws.close(); } catch (_) {} this.ws = null; }
+      this.rxBuf = new Uint8Array(0);
     }
   }
 
-  // ==================== 2. ZERO-LAG СЕТЕВОЙ ДВИЖОК (TRICKLE ICE + 2 DATACHANNELS + BACKPRESSURE) ====================
+  // ==================== 2. СЕТЕВОЙ ДВИЖОК (WEBRTC P2P В ЛОББИ + MQTT РЕЛЕ + NTFY СИГНАЛИНГ) ====================
   const ICE_CFG = {
     iceServers: [
       { urls: 'stun:stun.l.google.com:19302' },
       { urls: 'stun:stun1.l.google.com:19302' },
+      { urls: 'stun:stun2.l.google.com:19302' },
       { urls: 'stun:stun.cloudflare.com:3478' }
     ]
   };
@@ -896,43 +917,45 @@
     role: null, // 'host' | 'client'
     code: '',
     sid: Math.random().toString(36).slice(2, 9),
-    seenMids: new Set(),
+    seenMsgIds: new Set(),
     brokers: [],
     ntfyTimer: null,
-    p2pRetryTimer: null,
+    autoRetryTimer: null,
     pingTimer: null,
     pc: null,
     dcFast: null,
     dcRel: null,
-    pendingCandidates: [],
+    pendingIceCandidates: [],
     paired: false,
     p2pReady: false,
+    iceState: 'new',
     rttMs: null,
     fastSeqOut: 1,
     fastSeqIn: 0,
     onPaired: null,
     onFastMsg: null,
     onRelMsg: null,
-    onStatus: null,
-    onDiag: null,
+    onBrokerStatus: null,
+    onP2PStatus: null,
 
     topics(code) {
-      return { h2c: `brcoop26_${code}_h2c`, c2h: `brcoop26_${code}_c2h` };
+      return { h2c: `neon26_${code}_h2c`, c2h: `neon26_${code}_c2h` };
     },
 
     reset() {
       this.role = null;
       this.paired = false;
       this.p2pReady = false;
+      this.iceState = 'new';
       this.rttMs = null;
       this.fastSeqOut = 1;
       this.fastSeqIn = 0;
-      this.seenMids.clear();
-      this.pendingCandidates = [];
+      this.seenMsgIds.clear();
+      this.pendingIceCandidates = [];
       for (const b of this.brokers) b.close();
       this.brokers = [];
       clearInterval(this.ntfyTimer); this.ntfyTimer = null;
-      clearInterval(this.p2pRetryTimer); this.p2pRetryTimer = null;
+      clearTimeout(this.autoRetryTimer); this.autoRetryTimer = null;
       clearInterval(this.pingTimer); this.pingTimer = null;
       if (this.dcFast) { try { this.dcFast.close(); } catch (_) {} this.dcFast = null; }
       if (this.dcRel) { try { this.dcRel.close(); } catch (_) {} this.dcRel = null; }
@@ -942,51 +965,44 @@
     start(role, code) {
       this.reset();
       this.role = role;
-      this.code = code;
+      this.code = code.toUpperCase();
       this.sid = Math.random().toString(36).slice(2, 9);
-      const t = this.topics(code);
+      const t = this.topics(this.code);
       const subTopic = role === 'host' ? t.c2h : t.h2c;
 
       const emqx = new MiniMQTT(
         'wss://broker.emqx.io:8084/mqtt',
-        'arena_' + this.sid + '_1',
-        st => { this.onStatus && this.onStatus('emqx', st); this.onBrokerReady(); },
+        'na_' + this.sid + '_1',
+        st => { this.onBrokerStatus && this.onBrokerStatus('emqx', st); this.onBrokerReady(); },
         (_, txt) => this.handleSignalRaw(txt)
       );
       const hive = new MiniMQTT(
         'wss://broker.hivemq.com:8884/mqtt',
-        'arena_' + this.sid + '_2',
-        st => { this.onStatus && this.onStatus('hive', st); this.onBrokerReady(); },
+        'na_' + this.sid + '_2',
+        st => { this.onBrokerStatus && this.onBrokerStatus('hive', st); this.onBrokerReady(); },
         (_, txt) => this.handleSignalRaw(txt)
       );
-
       this.brokers = [emqx, hive];
       emqx.connect(subTopic);
       hive.connect(subTopic);
 
-      // ntfy.sh используется ТОЛЬКО для сигналинга (пока не открыт P2P)
-      this.onStatus && this.onStatus('ntfy', 'wait');
+      // ntfy.sh — СТРОГО резервный сигналинг (Offer/Answer/ICE/Hello), НИКОГДА игровые кадры!
+      this.onBrokerStatus && this.onBrokerStatus('ntfy', 'wait');
       this.pollNtfy(subTopic);
       this.ntfyTimer = setInterval(() => {
         if (!this.p2pReady) this.pollNtfy(subTopic);
         else { clearInterval(this.ntfyTimer); this.ntfyTimer = null; }
-      }, 2000);
+      }, 2200);
 
-      // Измерение RTT (пинга) раз в секунду
+      // Измерение реального RTT раз в 1с
       this.pingTimer = setInterval(() => {
         if (this.paired) this.sendReliable({ t: 'ping', ts: performance.now() });
       }, 1000);
 
-      // Авто-повтор WebRTC рукопожатия каждые 5 секунд, если всё ещё на реле
-      if (role === 'host') {
-        this.p2pRetryTimer = setInterval(() => {
-          if (this.paired && !this.p2pReady) {
-            this.initWebRTCHost(true);
-          }
-        }, 5000);
+      if (role === 'client') {
+        this.sendHello();
+        this.emitP2PStatus();
       }
-
-      if (role === 'client') this.sendHello();
     },
 
     onBrokerReady() {
@@ -995,7 +1011,6 @@
 
     sendHello() {
       this.sendSignal({ t: 'hello' });
-      this.onDiag && this.onDiag('Поиск комнаты ' + this.code + '...', '');
     },
 
     sendSignal(obj) {
@@ -1004,25 +1019,25 @@
       const pubTopic = this.role === 'host' ? t.h2c : t.c2h;
       const pkt = Object.assign({}, obj, {
         sid: this.sid,
-        mid: Math.random().toString(36).slice(2, 10),
+        msgId: Math.random().toString(36).slice(2, 10) + '_' + Date.now().toString(36),
         ts: Date.now()
       });
       const str = JSON.stringify(pkt);
-      for (const b of this.brokers) b.publish(pubTopic, str, false);
+      for (const b of this.brokers) b.publish(pubTopic, str, 0);
 
-      // В ntfy.sh шлём ТОЛЬКО сигналинг (hello/ack/offer/answer/ice), НИКОГДА игровые кадры!
-      if (obj.t === 'hello' || obj.t === 'ack' || obj.t === 'offer' || obj.t === 'answer') {
+      // В ntfy.sh отправляем ТОЛЬКО сигналинг
+      if (obj.t === 'hello' || obj.t === 'ack' || obj.t === 'offer' || obj.t === 'answer' || obj.t === 'retry_p2p') {
         fetch(`https://ntfy.sh/${pubTopic}`, { method: 'POST', body: str })
-          .then(r => { if (r.ok) this.onStatus && this.onStatus('ntfy', 'ok'); })
-          .catch(() => { this.onStatus && this.onStatus('ntfy', 'err'); });
+          .then(r => { if (r.ok) this.onBrokerStatus && this.onBrokerStatus('ntfy', 'ok'); })
+          .catch(() => { this.onBrokerStatus && this.onBrokerStatus('ntfy', 'err'); });
       }
     },
 
     async pollNtfy(subTopic) {
       try {
         const res = await fetch(`https://ntfy.sh/${subTopic}/json?poll=1&since=30s`);
-        if (!res.ok) { this.onStatus && this.onStatus('ntfy', 'err'); return; }
-        this.onStatus && this.onStatus('ntfy', 'ok');
+        if (!res.ok) { this.onBrokerStatus && this.onBrokerStatus('ntfy', 'err'); return; }
+        this.onBrokerStatus && this.onBrokerStatus('ntfy', 'ok');
         const txt = await res.text();
         if (!txt.trim()) return;
         for (const line of txt.trim().split('\n')) {
@@ -1032,7 +1047,7 @@
           } catch (_) {}
         }
       } catch (_) {
-        this.onStatus && this.onStatus('ntfy', 'err');
+        this.onBrokerStatus && this.onBrokerStatus('ntfy', 'err');
       }
     },
 
@@ -1041,57 +1056,63 @@
       try { msg = JSON.parse(txt); } catch (_) { return; }
       if (!msg || msg.sid === this.sid) return;
       if (msg.ts && Math.abs(Date.now() - msg.ts) > 120000) return;
-      if (msg.mid) {
-        if (this.seenMids.has(msg.mid)) return;
-        this.seenMids.add(msg.mid);
-        if (this.seenMids.size > 400) this.seenMids.delete(this.seenMids.values().next().value);
+
+      // КРИТИЧНО: дедупликация сигналинга (EMQX + HiveMQ + ntfy)
+      if (msg.msgId) {
+        if (this.seenMsgIds.has(msg.msgId)) return;
+        this.seenMsgIds.add(msg.msgId);
+        if (this.seenMsgIds.size > 500) {
+          this.seenMsgIds.delete(this.seenMsgIds.values().next().value);
+        }
       }
 
       if (msg.t === 'hello' && this.role === 'host') {
         if (!this.paired) {
           this.paired = true;
           this.sendSignal({ t: 'ack' });
-          this.onDiag && this.onDiag('✅ Игрок найден! Поднимаем прямой Wi-Fi P2P...', 'ok');
           this.onPaired && this.onPaired();
-          this.initWebRTCHost(true);
+          this.startWebRTCHost(true);
+          // Авто-повтор WebRTC 1 раз через 4с, если не поднялся
+          clearTimeout(this.autoRetryTimer);
+          this.autoRetryTimer = setTimeout(() => {
+            if (this.paired && !this.p2pReady) this.startWebRTCHost(true);
+          }, 4000);
         } else {
           this.sendSignal({ t: 'ack' });
         }
+        this.emitP2PStatus();
       } else if (msg.t === 'ack' && this.role === 'client') {
         if (!this.paired) {
           this.paired = true;
-          this.onDiag && this.onDiag('✅ Подключено к хосту! Ожидание старта...', 'ok');
           this.onPaired && this.onPaired();
         }
+        this.emitP2PStatus();
       } else if (msg.t === 'offer' && this.role === 'client') {
         this.acceptOfferAndAnswer(msg.sdp, true);
       } else if (msg.t === 'answer' && this.role === 'host') {
         this.applyAnswer(msg.sdp);
       } else if (msg.t === 'ice' && msg.c) {
-        this.addRemoteCandidate(msg.c);
+        this.addRemoteIce(msg.c);
       } else if (msg.t === 'retry_p2p' && this.role === 'host') {
-        if (!this.p2pReady) this.initWebRTCHost(true);
+        if (!this.p2pReady) this.startWebRTCHost(true);
       } else if (msg.t === 'f') {
-        // Быстрый игровой кадр через MQTT-реле (если P2P ещё не готов)
         if (!this.p2pReady) this.handleFastIncoming(msg.d);
       } else if (msg.t === 'r') {
-        // Надёжное событие через MQTT-реле
         if (!this.p2pReady) this.handleRelIncoming(msg.d);
       }
     },
 
-    // --- Trickle ICE WebRTC + 2 DataChannels (fast + reliable) ---
-    async addRemoteCandidate(cand) {
+    async addRemoteIce(cand) {
       if (this.pc && this.pc.remoteDescription && this.pc.remoteDescription.type) {
         try { await this.pc.addIceCandidate(cand); } catch (_) {}
       } else {
-        this.pendingCandidates.push(cand);
+        this.pendingIceCandidates.push(cand);
       }
     },
 
-    async flushCandidates() {
-      if (!this.pc || !this.pendingCandidates.length) return;
-      const list = this.pendingCandidates.splice(0);
+    async flushPendingIce() {
+      if (!this.pc || !this.pendingIceCandidates.length) return;
+      const list = this.pendingIceCandidates.splice(0);
       for (const c of list) {
         try { await this.pc.addIceCandidate(c); } catch (_) {}
       }
@@ -1102,11 +1123,13 @@
         if (this.dcFast && this.dcFast.readyState === 'open' && this.dcRel && this.dcRel.readyState === 'open') {
           this.p2pReady = true;
           clearInterval(this.ntfyTimer); this.ntfyTimer = null;
-          this.onDiag && this.onDiag('⚡ Прямое Wi-Fi P2P соединение установлено!', 'ok');
+          clearTimeout(this.autoRetryTimer); this.autoRetryTimer = null;
           if (!this.paired) {
             this.paired = true;
             this.onPaired && this.onPaired();
           }
+          this.sendReliable({ t: 'ping', ts: performance.now() });
+          this.emitP2PStatus();
           updateNetBadge();
         }
       };
@@ -1114,36 +1137,44 @@
       if (dc.label === 'fast') {
         this.dcFast = dc;
         dc.onopen = checkReady;
-        dc.onmessage = ev => {
-          try { this.handleFastIncoming(JSON.parse(ev.data)); } catch (_) {}
-        };
-        dc.onclose = () => { this.p2pReady = false; updateNetBadge(); };
-      } else if (dc.label === 'reliable') {
+        dc.onmessage = ev => { try { this.handleFastIncoming(JSON.parse(ev.data)); } catch (_) {} };
+        dc.onclose = () => { this.p2pReady = false; this.emitP2PStatus(); updateNetBadge(); };
+      } else if (dc.label === 'rel') {
         this.dcRel = dc;
         dc.onopen = checkReady;
-        dc.onmessage = ev => {
-          try { this.handleRelIncoming(JSON.parse(ev.data)); } catch (_) {}
-        };
-        dc.onclose = () => { this.p2pReady = false; updateNetBadge(); };
+        dc.onmessage = ev => { try { this.handleRelIncoming(JSON.parse(ev.data)); } catch (_) {} };
+        dc.onclose = () => { this.p2pReady = false; this.emitP2PStatus(); updateNetBadge(); };
       }
     },
 
-    async initWebRTCHost(trickle) {
-      if (this.pc) { try { this.pc.close(); } catch (_) {} }
-      this.pendingCandidates = [];
-      const pc = new RTCPeerConnection(ICE_CFG);
-      this.pc = pc;
-
+    attachPCListeners(pc, trickle) {
+      pc.oniceconnectionstatechange = () => {
+        this.iceState = pc.iceConnectionState;
+        if (this.iceState === 'disconnected' || this.iceState === 'failed') {
+          this.p2pReady = false;
+        }
+        this.emitP2PStatus();
+        updateNetBadge();
+      };
       if (trickle) {
         pc.onicecandidate = ev => {
           if (ev.candidate) this.sendSignal({ t: 'ice', c: ev.candidate });
         };
       }
+    },
 
-      // 1) Ненадёжный UDP-канал без задержек и повторов
+    async startWebRTCHost(trickle) {
+      if (this.pc) { try { this.pc.close(); } catch (_) {} }
+      this.pendingIceCandidates = [];
+      this.iceState = 'checking';
+      this.emitP2PStatus();
+
+      const pc = new RTCPeerConnection(ICE_CFG);
+      this.pc = pc;
+      this.attachPCListeners(pc, trickle);
+
       this.bindDataChannel(pc.createDataChannel('fast', { ordered: false, maxRetransmits: 0 }));
-      // 2) Надёжный канал для событий (старт, апгрейды, пинг)
-      this.bindDataChannel(pc.createDataChannel('reliable', { ordered: true }));
+      this.bindDataChannel(pc.createDataChannel('rel', { ordered: true }));
 
       const offer = await pc.createOffer();
       await pc.setLocalDescription(offer);
@@ -1159,37 +1190,35 @@
 
     async acceptOfferAndAnswer(sdp, trickle) {
       if (this.pc) { try { this.pc.close(); } catch (_) {} }
-      this.pendingCandidates = [];
+      this.pendingIceCandidates = [];
+      this.iceState = 'checking';
+      this.emitP2PStatus();
+
       const pc = new RTCPeerConnection(ICE_CFG);
       this.pc = pc;
-
-      if (trickle) {
-        pc.onicecandidate = ev => {
-          if (ev.candidate) this.sendSignal({ t: 'ice', c: ev.candidate });
-        };
-      }
-
+      this.attachPCListeners(pc, trickle);
       pc.ondatachannel = ev => this.bindDataChannel(ev.channel);
-      await pc.setRemoteDescription({ type: 'offer', sdp });
-      await this.flushCandidates();
 
-      const ans = await pc.createAnswer();
-      await pc.setLocalDescription(ans);
-
-      if (trickle) {
-        this.sendSignal({ t: 'answer', sdp: pc.localDescription.sdp });
-        return pc.localDescription.sdp;
-      } else {
-        await this.waitIceManual(pc);
-        return pc.localDescription.sdp;
-      }
+      try {
+        await pc.setRemoteDescription({ type: 'offer', sdp });
+        await this.flushPendingIce();
+        const ans = await pc.createAnswer();
+        await pc.setLocalDescription(ans);
+        if (trickle) {
+          this.sendSignal({ t: 'answer', sdp: pc.localDescription.sdp });
+          return pc.localDescription.sdp;
+        } else {
+          await this.waitIceManual(pc);
+          return pc.localDescription.sdp;
+        }
+      } catch (_) { return ''; }
     },
 
     async applyAnswer(sdp) {
       if (!this.pc || this.pc.signalingState === 'stable') return;
       try {
         await this.pc.setRemoteDescription({ type: 'answer', sdp });
-        await this.flushCandidates();
+        await this.flushPendingIce();
       } catch (_) {}
     },
 
@@ -1197,22 +1226,40 @@
       return new Promise(resolve => {
         if (pc.iceGatheringState === 'complete') return resolve();
         const done = () => { clearTimeout(tm); pc.onicegatheringstatechange = null; resolve(); };
-        const tm = setTimeout(done, 1500);
+        const tm = setTimeout(done, 1600);
         pc.onicegatheringstatechange = () => { if (pc.iceGatheringState === 'complete') done(); };
       });
     },
 
     requestP2PRetry() {
       if (this.p2pReady) return;
-      if (this.role === 'host') this.initWebRTCHost(true);
+      if (this.role === 'host') this.startWebRTCHost(true);
       else this.sendSignal({ t: 'retry_p2p' });
       showToast('Повторная попытка Wi-Fi P2P...');
+    },
+
+    emitP2PStatus() {
+      if (!this.onP2PStatus) return;
+      const ms = this.rttMs !== null ? `${this.rttMs} мс` : '-- мс';
+      if (this.p2pReady) {
+        this.onP2PStatus(`⚡ Wi-Fi P2P готов • ${ms}`, 'ok', false);
+      } else if (this.paired) {
+        if (this.iceState === 'failed' || this.iceState === 'disconnected') {
+          this.onP2PStatus(`☁️ Реле MQTT • ${ms} (ICE: ${this.iceState})`, 'warn', true);
+        } else {
+          this.onP2PStatus(`⏳ Подключаем Wi-Fi P2P... (ICE: ${this.iceState})`, 'warn', true);
+        }
+      } else if (this.role === 'host') {
+        this.onP2PStatus(`Комната ${this.code} готова. Ждём 2-го игрока...`, '', false);
+      } else if (this.role === 'client') {
+        this.onP2PStatus(`Поиск комнаты ${this.code}...`, '', false);
+      }
     },
 
     handleFastIncoming(arr) {
       if (!Array.isArray(arr) || arr.length < 2) return;
       const seq = arr[0];
-      if (seq <= this.fastSeqIn) return; // Отбрасываем устаревшие / пришедшие не по порядку пакеты
+      if (seq <= this.fastSeqIn) return;
       this.fastSeqIn = seq;
       this.onFastMsg && this.onFastMsg(arr);
     },
@@ -1225,34 +1272,31 @@
       }
       if (msg.t === 'pong') {
         this.rttMs = Math.max(1, Math.round(performance.now() - msg.ts));
+        this.emitP2PStatus();
         updateNetBadge();
         return;
       }
       this.onRelMsg && this.onRelMsg(msg);
     },
 
-    // Отправка быстрых кадров (снапшоты / ввод) с жёсткой защитой от переполнения буфера
+    // Быстрый канал (30 Гц P2P / 12 Гц MQTT Реле) со строгим backpressure
     sendFast(payloadArray) {
-      const seq = this.fastSeqOut++;
-      payloadArray[0] = seq;
-
+      payloadArray[0] = this.fastSeqOut++;
       if (this.p2pReady && this.dcFast && this.dcFast.readyState === 'open') {
-        if (this.dcFast.bufferedAmount >= 8192) return false; // Пропускаем кадр вместо очереди!
+        if (this.dcFast.bufferedAmount > 16384) return false;
         try { this.dcFast.send(JSON.stringify(payloadArray)); return true; } catch (_) {}
       }
-
       if (this.paired) {
         const t = this.topics(this.code);
         const pubTopic = this.role === 'host' ? t.h2c : t.c2h;
         const pkt = JSON.stringify({ t: 'f', d: payloadArray, sid: this.sid });
         for (const b of this.brokers) {
-          if (b.connected) return b.publish(pubTopic, pkt, true); // dropIfBusy = true
+          if (b.connected) return b.publish(pubTopic, pkt, 8192);
         }
       }
       return false;
     },
 
-    // Отправка надёжных событий (старт, апгрейды, пинг)
     sendReliable(obj) {
       if (this.p2pReady && this.dcRel && this.dcRel.readyState === 'open') {
         try { this.dcRel.send(JSON.stringify(obj)); return true; } catch (_) {}
@@ -1262,7 +1306,7 @@
         const pubTopic = this.role === 'host' ? t.h2c : t.c2h;
         const pkt = JSON.stringify({ t: 'r', d: obj, sid: this.sid });
         for (const b of this.brokers) {
-          if (b.connected) return b.publish(pubTopic, pkt, false);
+          if (b.connected) return b.publish(pubTopic, pkt, 0);
         }
       }
       return false;
@@ -1290,75 +1334,73 @@
       const now = this.ctx.currentTime;
       const osc = this.ctx.createOscillator();
       const gain = this.ctx.createGain();
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
+      osc.connect(gain); gain.connect(this.ctx.destination);
 
       if (type === 'shoot') {
         osc.type = 'triangle';
         osc.frequency.setValueAtTime(520, now);
         osc.frequency.exponentialRampToValueAtTime(170, now + 0.05);
-        gain.gain.setValueAtTime(0.05, now);
+        gain.gain.setValueAtTime(0.045, now);
         gain.gain.exponentialRampToValueAtTime(0.001, now + 0.055);
         osc.start(now); osc.stop(now + 0.06);
       } else if (type === 'hit') {
         osc.type = 'square';
         osc.frequency.setValueAtTime(160, now);
         osc.frequency.exponentialRampToValueAtTime(65, now + 0.045);
-        gain.gain.setValueAtTime(0.04, now);
+        gain.gain.setValueAtTime(0.035, now);
         gain.gain.exponentialRampToValueAtTime(0.001, now + 0.05);
         osc.start(now); osc.stop(now + 0.055);
       } else if (type === 'xp') {
         osc.type = 'sine';
-        osc.frequency.setValueAtTime(680, now);
-        osc.frequency.exponentialRampToValueAtTime(1150, now + 0.065);
-        gain.gain.setValueAtTime(0.05, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.07);
-        osc.start(now); osc.stop(now + 0.075);
+        osc.frequency.setValueAtTime(700, now);
+        osc.frequency.exponentialRampToValueAtTime(1180, now + 0.06);
+        gain.gain.setValueAtTime(0.045, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.065);
+        osc.start(now); osc.stop(now + 0.07);
       } else if (type === 'dash') {
         osc.type = 'sawtooth';
-        osc.frequency.setValueAtTime(290, now);
+        osc.frequency.setValueAtTime(300, now);
         osc.frequency.exponentialRampToValueAtTime(85, now + 0.12);
-        gain.gain.setValueAtTime(0.07, now);
+        gain.gain.setValueAtTime(0.065, now);
         gain.gain.exponentialRampToValueAtTime(0.001, now + 0.13);
         osc.start(now); osc.stop(now + 0.14);
-      } else if (type === 'levelup') {
+      } else if (type === 'levelup' || type === 'revive') {
         osc.type = 'triangle';
         osc.frequency.setValueAtTime(440, now);
         osc.frequency.setValueAtTime(554, now + 0.08);
         osc.frequency.setValueAtTime(659, now + 0.16);
         osc.frequency.setValueAtTime(880, now + 0.24);
-        gain.gain.setValueAtTime(0.1, now);
+        gain.gain.setValueAtTime(0.09, now);
         gain.gain.exponentialRampToValueAtTime(0.001, now + 0.36);
         osc.start(now); osc.stop(now + 0.38);
+      } else if (type === 'telegraph') {
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(220, now);
+        osc.frequency.linearRampToValueAtTime(420, now + 0.18);
+        gain.gain.setValueAtTime(0.07, now);
+        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.2);
+        osc.start(now); osc.stop(now + 0.21);
       } else if (type === 'slam') {
         osc.type = 'sawtooth';
         osc.frequency.setValueAtTime(115, now);
         osc.frequency.exponentialRampToValueAtTime(30, now + 0.3);
-        gain.gain.setValueAtTime(0.16, now);
+        gain.gain.setValueAtTime(0.15, now);
         gain.gain.exponentialRampToValueAtTime(0.001, now + 0.32);
         osc.start(now); osc.stop(now + 0.34);
-      } else if (type === 'roar') {
-        osc.type = 'sawtooth';
-        osc.frequency.setValueAtTime(155, now);
-        osc.frequency.linearRampToValueAtTime(82, now + 0.42);
-        gain.gain.setValueAtTime(0.13, now);
-        gain.gain.exponentialRampToValueAtTime(0.001, now + 0.45);
-        osc.start(now); osc.stop(now + 0.48);
       }
     }
   };
 
-  // ==================== 4. КОНСТАНТЫ ИГРЫ И УЛУЧШЕНИЯ ====================
+  // ==================== 4. КОНСТАНТЫ ИГРЫ И 9 УЛУЧШЕНИЙ ====================
   const ARENA_W = 1600;
-  const ARENA_H = 1040;
+  const ARENA_H = 1000;
   const REVIVE_RADIUS = 95;
-  const REVIVE_TIME = 2.5;
+  const REVIVE_TIME = 3.0;
 
-  const ENEMY_TYPES = ['slime', 'dasher', 'shooter'];
-  const ENEMY_COLORS = ['#fb7185', '#f59e0b', '#a855f7'];
-  const ENEMY_RADII = [15, 12, 16];
+  // 0: Swarmer, 1: Chaser, 2: Shooter, 3: Tank
+  const ENEMY_COLORS = ['#fbbf24', '#fb7185', '#a855f7', '#ef4444'];
+  const BULLET_COLORS = ['#38bdf8', '#fbbf24', '#f43f5e']; // 0: normal, 1: crit, 2: enemy
 
-  const BOSS_STATES = ['idle', 'tele_charge', 'charge', 'tele_jump', 'tele_fan'];
   const BOSS_NAMES = [
     'ЖЕЛЕЗНЫЙ ГОЛЕМ',
     'БАГРОВЫЙ ПРЫГУН',
@@ -1370,16 +1412,16 @@
   const UPGRADES = [
     { id: 'dmg', icon: '⚔️', name: 'Урон +25%', desc: 'Увеличивает урон всех выстрелов на 25%', apply: p => { p.dmg *= 1.25; } },
     { id: 'rof', icon: '⚡', name: 'Скорострельность +20%', desc: 'Оружие стреляет на 20% быстрее', apply: p => { p.fireRate *= 1.20; } },
-    { id: 'multi', icon: '🔱', name: 'Мультивыстрел', desc: '+1 дополнительный снаряд веером', apply: p => { p.multishot += 1; } },
     { id: 'spd', icon: '👟', name: 'Скорость +15%', desc: 'Персонаж двигается на 15% быстрее', apply: p => { p.speed *= 1.15; } },
     { id: 'hp', icon: '❤️', name: 'Макс. HP +30', desc: '+30 макс. здоровья и лечение +40 HP', apply: p => { p.maxHp += 30; p.hp = Math.min(p.maxHp, p.hp + 40); } },
-    { id: 'pierce', icon: '🗡️', name: 'Пробивание +1', desc: 'Снаряды пробивают на 1 врага больше насквозь', apply: p => { p.pierce += 1; } },
-    { id: 'crit', icon: '🎯', name: 'Крит. удар +15%', desc: '+15% шанс нанести двойной урон (x2)', apply: p => { p.critChance = Math.min(0.85, p.critChance + 0.15); } },
-    { id: 'dash', icon: '💨', name: 'Быстрый рывок', desc: 'Перезарядка рывка уменьшена на 25%', apply: p => { p.dashCdMax = Math.max(0.55, p.dashCdMax * 0.75); } },
-    { id: 'drone', icon: '🛸', name: 'Орбитальный дрон', desc: 'Добавляет боевой дрон, вращающийся вокруг вас', apply: p => { p.drones += 1; } },
+    { id: 'multi', icon: '🔱', name: 'Мультивыстрел', desc: '+1 дополнительный снаряд веером', apply: p => { p.multishot += 1; } },
+    { id: 'pierce', icon: '🗡️', name: 'Пробитие +1', desc: 'Снаряды пробивают на 1 врага больше', apply: p => { p.pierce += 1; } },
+    { id: 'bspd', icon: '🚀', name: 'Скорость пуль +25%', desc: 'Снаряды летят быстрее и дальше', apply: p => { p.bulletSpeed *= 1.25; p.range += 45; } },
+    { id: 'dash', icon: '💨', name: 'Рывок -25% КД', desc: 'Перезарядка рывка уменьшена на 25%', apply: p => { p.dashCdMax = Math.max(0.55, p.dashCdMax * 0.75); } },
+    { id: 'crit', icon: '🎯', name: 'Крит +15% и Магнит', desc: '+15% шанс крита x2 и +45 радиус сбора XP', apply: p => { p.critChance = Math.min(0.85, p.critChance + 0.15); p.magnet += 45; } },
   ];
 
-  // ==================== 5. DOM И UI ====================
+  // ==================== 5. DOM ЭЛЕМЕНТЫ ====================
   const canvas = document.getElementById('gameCanvas');
   const ctx = canvas.getContext('2d');
   const hud = document.getElementById('hud');
@@ -1390,15 +1432,21 @@
   const endOverlay = document.getElementById('endOverlay');
 
   const hostCodeDisplay = document.getElementById('hostCodeDisplay');
-  const hostDiag = document.getElementById('hostDiag');
+  const hostDiagBar = document.getElementById('hostDiagBar');
+  const hostDiagTxt = document.getElementById('hostDiagTxt');
+  const btnHostRetryP2P = document.getElementById('btnHostRetryP2P');
   const btnStartCoop = document.getElementById('btnStartCoop');
+
   const joinCodeInput = document.getElementById('joinCodeInput');
-  const joinDiag = document.getElementById('joinDiag');
+  const joinDiagBar = document.getElementById('joinDiagBar');
+  const joinDiagTxt = document.getElementById('joinDiagTxt');
+  const btnJoinRetryP2P = document.getElementById('btnJoinRetryP2P');
 
   const xpFill = document.getElementById('xpFill');
   const xpText = document.getElementById('xpText');
   const waveText = document.getElementById('waveText');
   const waveProgress = document.getElementById('waveProgress');
+  const netPillWrap = document.getElementById('netPillWrap');
   const netBadge = document.getElementById('netBadge');
   const netRetryBtn = document.getElementById('netRetryBtn');
   const bossBarWrap = document.getElementById('bossBarWrap');
@@ -1414,19 +1462,28 @@
   const dashBtn = document.getElementById('dashBtn');
   const dashCdCircle = document.getElementById('dashCdCircle');
   const upgradeGrid = document.getElementById('upgradeGrid');
-  const upgradeWait = document.getElementById('upgradeWait');
   const upgradeSubtitle = document.getElementById('upgradeSubtitle');
+  const partnerStatus = document.getElementById('partnerStatus');
 
   const banner = document.getElementById('banner');
   const bannerTitle = document.getElementById('bannerTitle');
   const bannerSub = document.getElementById('bannerSub');
   const toastEl = document.getElementById('toast');
+  const portraitToast = document.getElementById('portraitToast');
 
   function showToast(msg) {
     toastEl.textContent = msg;
     toastEl.classList.add('show');
     clearTimeout(showToast._t);
     showToast._t = setTimeout(() => toastEl.classList.remove('show'), 2000);
+  }
+
+  function showPortraitHintOnce() {
+    if (window.innerHeight > window.innerWidth && window.innerWidth < 768) {
+      portraitToast.classList.add('show');
+      clearTimeout(showPortraitHintOnce._t);
+      showPortraitHintOnce._t = setTimeout(() => portraitToast.classList.remove('show'), 3500);
+    }
   }
 
   function copyText(txt, okMsg) {
@@ -1450,29 +1507,29 @@
 
   function updateNetBadge() {
     if (mode === 'solo' || mode === 'menu') {
-      netBadge.classList.add('hidden');
-      netRetryBtn.classList.add('hidden');
+      netPillWrap.classList.add('hidden');
       return;
     }
-    netBadge.classList.remove('hidden');
-    const msTxt = Net.rttMs !== null ? `${Net.rttMs} мс` : '-- мс';
+    netPillWrap.classList.remove('hidden');
+    const msTxt = Net.rttMs !== null ? `${Net.rttMs}мс` : '--мс';
     if (Net.p2pReady) {
-      netBadge.textContent = `⚡ Wi-Fi P2P • ${msTxt}`;
+      netBadge.textContent = `⚡ ${msTxt}`;
       netBadge.className = 'net-badge';
       netRetryBtn.classList.add('hidden');
     } else {
-      netBadge.textContent = `☁️ Реле • ${msTxt}`;
+      netBadge.textContent = `☁️ ${msTxt}`;
       netBadge.className = 'net-badge relay';
       netRetryBtn.classList.remove('hidden');
     }
   }
 
   netRetryBtn.addEventListener('click', () => Net.requestP2PRetry());
+  btnHostRetryP2P.addEventListener('click', () => Net.requestP2PRetry());
+  btnJoinRetryP2P.addEventListener('click', () => Net.requestP2PRetry());
 
   // ==================== 6. СОСТОЯНИЕ ИГРЫ И КЛИЕНТСКИЙ МИР ====================
   let mode = 'menu'; // 'menu' | 'solo' | 'host' | 'client'
-  const localInput = { mx: 0, my: 0, dash: false, lastSentMx: 0, lastSentMy: 0 };
-  const remoteInput = { mx: 0, my: 0, dash: false, seqAck: 0 };
+  const localInput = { mx: 0, my: 0, dash: false };
 
   let viewW = window.innerWidth;
   let viewH = window.innerHeight;
@@ -1494,16 +1551,19 @@
   let particles = [];
   let shockwaves = [];
   let floatTexts = [];
-  let gameTime = 0;
+  let trails = []; // Послесвечение при рывке
 
-  // Клиентский мир (Client-Side Prediction для И2 + 60 FPS интерполяция/экстраполяция всего остального)
+  // На Хосте: целевая поза И2, присланная Клиентом (Owner-Authoritative P2!)
+  const p2RemotePose = { active: false, x: ARENA_W / 2 + 70, y: ARENA_H / 2, vx: 0, vy: 0, aim: 0, dashing: false, dashCd: 0 };
+
+  // На Клиенте: полностью локальный P2 + интерполируемый/экстраполируемый мир
   const clientWorld = {
     active: false,
     paused: false,
     wave: 1, waveKills: 0, waveGoal: 12,
     level: 1, xp: 0, xpNeed: 10, totalKills: 0,
     p1: null,
-    p2: null, // Локально предсказываемый игрок-гость!
+    p2: null, // 100% Owner-Authoritative на Клиенте!
     enemies: new Map(),
     bullets: new Map(),
     gems: new Map(),
@@ -1517,8 +1577,8 @@
     clientWorld.paused = false;
     clientWorld.wave = 1; clientWorld.waveKills = 0; clientWorld.waveGoal = 12;
     clientWorld.level = 1; clientWorld.xp = 0; clientWorld.xpNeed = 10; clientWorld.totalKills = 0;
-    clientWorld.p1 = { id: 1, x: ARENA_W / 2 - 65, y: ARENA_H / 2, tx: ARENA_W / 2 - 65, ty: ARENA_H / 2, vx: 0, vy: 0, hp: 100, mhp: 100, cdPct: 0, a: 0, dn: 0, rv: 0, dr: 0, dt: 0 };
-    clientWorld.p2 = { id: 2, x: ARENA_W / 2 + 65, y: ARENA_H / 2, vx: 0, vy: 0, hp: 100, mhp: 100, speed: 260, dashCd: 0, dashCdMax: 2.2, dashTime: 0, dashVx: 0, dashVy: 0, a: 0, dn: 0, rv: 0, dr: 0 };
+    clientWorld.p1 = { id: 1, x: ARENA_W / 2 - 70, y: ARENA_H / 2, tx: ARENA_W / 2 - 70, ty: ARENA_H / 2, vx: 0, vy: 0, aim: 0, hp: 100, maxHp: 100, downed: false, dashing: false, invuln: 0, reviveProg: 0 };
+    clientWorld.p2 = { id: 2, x: ARENA_W / 2 + 70, y: ARENA_H / 2, vx: 0, vy: 0, aim: 0, hp: 100, maxHp: 100, speed: 270, dashCd: 0, dashCdMax: 2.2, dashTime: 0, dashVx: 0, dashVy: 0, downed: false, invuln: 0, reviveProg: 0 };
     clientWorld.enemies.clear();
     clientWorld.bullets.clear();
     clientWorld.gems.clear();
@@ -1533,16 +1593,16 @@
     return {
       id, x, y, vx: 0, vy: 0, r: 18, color,
       hp: 100, maxHp: 100,
-      speed: 260,
+      speed: 270,
       dmg: 22,
-      fireRate: 2.3,
+      fireRate: 2.4,
       fireTimer: 0,
+      bulletSpeed: 660,
       multishot: 1,
       pierce: 0,
       critChance: 0.1,
-      range: 350,
-      magnet: 125,
-      drones: 0,
+      range: 360,
+      magnet: 130,
       dashCd: 0,
       dashCdMax: 2.2,
       dashTime: 0,
@@ -1556,13 +1616,19 @@
 
   function initGame(isCoop) {
     nextId = 1;
-    particles = [];
-    shockwaves = [];
-    floatTexts = [];
-    gameTime = 0;
+    particles = []; shockwaves = []; floatTexts = []; trails = [];
 
-    const players = [createPlayer(1, ARENA_W / 2 - (isCoop ? 65 : 0), ARENA_H / 2, '#38bdf8')];
-    if (isCoop) players.push(createPlayer(2, ARENA_W / 2 + 65, ARENA_H / 2, '#f59e0b'));
+    const players = [createPlayer(1, ARENA_W / 2 - (isCoop ? 70 : 0), ARENA_H / 2, '#38bdf8')];
+    if (isCoop) {
+      const p2 = createPlayer(2, ARENA_W / 2 + 70, ARENA_H / 2, '#fb923c');
+      players.push(p2);
+      p2RemotePose.active = true;
+      p2RemotePose.x = p2.x; p2RemotePose.y = p2.y;
+      p2RemotePose.vx = 0; p2RemotePose.vy = 0;
+      p2RemotePose.dashing = false;
+    } else {
+      p2RemotePose.active = false;
+    }
 
     gameState = {
       running: true,
@@ -1595,6 +1661,7 @@
     upgradeOverlay.classList.add('hidden');
     hud.classList.remove('hidden');
     updateNetBadge();
+    showPortraitHintOnce();
     showBanner('ВОЛНА 1', 'Уничтожайте врагов и собирайте опыт!', '#38bdf8');
   }
 
@@ -1603,7 +1670,7 @@
   window.addEventListener('keydown', e => {
     keys[e.code] = true;
     if (e.code === 'Space' || e.code === 'ShiftLeft' || e.code === 'ShiftRight') {
-      triggerLocalDash();
+      localInput.dash = true;
     }
     if (!upgradeOverlay.classList.contains('hidden')) {
       if (e.key === '1') pickUpgrade(0);
@@ -1612,14 +1679,6 @@
     }
   });
   window.addEventListener('keyup', e => { keys[e.code] = false; });
-
-  function triggerLocalDash() {
-    localInput.dash = true;
-    // Мгновенно отправляем рывок гостя на хост без ожидания тика
-    if (mode === 'client' && clientWorld.active && !clientWorld.paused) {
-      sendClientInputNow();
-    }
-  }
 
   const stick = { active: false, id: null, ox: 0, oy: 0, cx: 0, cy: 0, maxR: 56, mx: 0, my: 0 };
 
@@ -1668,13 +1727,13 @@
   dashBtn.addEventListener('touchstart', e => {
     e.preventDefault(); e.stopPropagation();
     Sound.init();
-    triggerLocalDash();
+    localInput.dash = true;
     dashBtn.classList.add('pressed');
   }, { passive: false });
   dashBtn.addEventListener('touchend', () => dashBtn.classList.remove('pressed'));
   dashBtn.addEventListener('mousedown', e => {
     e.preventDefault(); Sound.init();
-    triggerLocalDash();
+    localInput.dash = true;
     dashBtn.classList.add('pressed');
   });
   window.addEventListener('mouseup', () => dashBtn.classList.remove('pressed'));
@@ -1718,25 +1777,28 @@
       choices[2] = randomUpgrades3();
       picked[2] = null;
     }
-    gameState.upgrade = { id: Date.now(), choices, picked };
+    gameState.upgrade = { choices, picked };
     Sound.play('levelup');
-    openUpgradeModal(choices[1], false);
+    openUpgradeModal(choices[1], gameState.isCoop);
     if (mode === 'host') {
       Net.sendReliable({ t: 'upg_open', c: choices[2] });
     }
   }
 
-  function openUpgradeModal(choiceIds, alreadyPicked) {
+  let localPickedUpgrade = false;
+  function openUpgradeModal(choiceIds, isCoop) {
+    localPickedUpgrade = false;
     upgradeOverlay.classList.remove('hidden');
     upgradeGrid.innerHTML = '';
-    upgradeWait.classList.toggle('hidden', !alreadyPicked);
-    upgradeSubtitle.textContent = alreadyPicked ? 'Выбор сделан!' : 'Выберите одно из трёх усилений';
+    upgradeSubtitle.textContent = 'Выберите одно из трёх усилений';
+    partnerStatus.classList.toggle('hidden', !isCoop);
+    partnerStatus.className = 'partner-status' + (isCoop ? '' : ' hidden');
+    partnerStatus.textContent = 'Напарник выбирает...';
 
     choiceIds.forEach((id, idx) => {
       const u = UPGRADES.find(x => x.id === id) || UPGRADES[0];
       const div = document.createElement('div');
       div.className = 'upg-item';
-      if (alreadyPicked) div.style.opacity = '0.45';
       div.innerHTML = `
         <div class="upg-icon">${u.icon}</div>
         <div class="upg-name">${u.name}</div>
@@ -1749,10 +1811,13 @@
   }
 
   function pickUpgrade(idx) {
+    if (localPickedUpgrade) return;
+    localPickedUpgrade = true;
+    for (const el of upgradeGrid.children) el.style.opacity = '0.45';
+    upgradeSubtitle.textContent = 'Выбор сделан! Ждём напарника...';
+
     if (mode === 'client') {
       Net.sendReliable({ t: 'upg_pick', i: idx });
-      upgradeWait.classList.remove('hidden');
-      upgradeSubtitle.textContent = 'Выбор отправлен!';
       return;
     }
     if (!gameState || !gameState.upgrade) return;
@@ -1770,15 +1835,23 @@
     const def = UPGRADES.find(x => x.id === choiceId);
     if (p && def) def.apply(p);
 
+    if (mode === 'host') {
+      if (playerId === 1) Net.sendReliable({ t: 'partner_picked' });
+      else {
+        partnerStatus.className = 'partner-status done';
+        partnerStatus.textContent = 'Напарник выбрал ✓';
+      }
+    }
+
     if (Object.values(upg.picked).every(v => v !== null)) {
       gameState.upgrade = null;
       gameState.paused = false;
       upgradeOverlay.classList.add('hidden');
-      if (mode === 'host') Net.sendReliable({ t: 'upg_close' });
+      if (mode === 'host') {
+        const p2 = gameState.players.find(pl => pl.id === 2);
+        Net.sendReliable({ t: 'upg_close', spd: p2 ? Math.round(p2.speed) : 270, cdm: p2 ? Math.round(p2.dashCdMax * 100) : 220 });
+      }
       if (gameState.xp >= gameState.xpNeed) triggerLevelUp();
-    } else if (playerId === 1) {
-      upgradeWait.classList.remove('hidden');
-      upgradeSubtitle.textContent = 'Выбор сделан!';
     }
   }
 
@@ -1788,7 +1861,7 @@
     gameState.waveKills = 0;
     gameState.enemies = [];
     gameState.boss = null;
-    gameState.bullets = gameState.bullets.filter(b => b.team === 1);
+    gameState.bullets = gameState.bullets.filter(b => b.owner !== 0);
 
     for (const p of gameState.players) {
       if (p.downed) {
@@ -1800,20 +1873,21 @@
 
     if (w % 3 === 0) {
       const tier = Math.floor(w / 3);
-      const name = BOSS_NAMES[(tier - 1) % BOSS_NAMES.length] + (tier > BOSS_NAMES.length ? ` MK-${tier}` : '');
+      const nameIdx = (tier - 1) % BOSS_NAMES.length;
       const mult = gameState.isCoop ? 1.55 : 1.0;
-      const maxHp = Math.round((540 + tier * 440) * mult);
+      const maxHp = Math.round((560 + tier * 460) * mult);
       gameState.boss = {
-        id: nextId++, name, tier,
-        x: ARENA_W / 2, y: 240, r: 44,
+        id: nextId++, nameIdx, tier,
+        x: ARENA_W / 2, y: 220, vx: 0, vy: 0, r: 44,
         hp: maxHp, maxHp,
-        stateIdx: 0, timer: 1.35, dur: 1.35,
-        tx: ARENA_W / 2, ty: 240, sx: ARENA_W / 2, sy: 240,
-        angle: 0, vx: 0, vy: 0, z: 0, flash: 0
+        state: 0, // 0:idle, 1:tele_charge, 2:charge, 3:tele_jump, 4:tele_fan
+        stateTimer: 1.35, stateDur: 1.35,
+        tx: ARENA_W / 2, ty: 220, sx: ARENA_W / 2, sy: 220,
+        angle: 0, attackType: 0, z: 0, flash: 0
       };
-      Sound.play('roar');
-      showBanner(`БОСС: ${name}`, `Волна ${w} — Уклоняйтесь от красных зон!`, '#f43f5e');
-      if (mode === 'host') Net.sendReliable({ t: 'wave', w, boss: name });
+      Sound.play('telegraph');
+      showBanner(`БОСС: ${BOSS_NAMES[nameIdx]}`, `Волна ${w} — Уклоняйтесь от красных зон!`, '#f43f5e');
+      if (mode === 'host') Net.sendReliable({ t: 'wave', w, boss: BOSS_NAMES[nameIdx] });
     } else {
       gameState.waveGoal = 10 + w * 4 + (gameState.isCoop ? 4 : 0);
       gameState.spawnTimer = 0.4;
@@ -1832,23 +1906,25 @@
     else { x = 40; y = 60 + Math.random() * (ARENA_H - 120); }
 
     const roll = Math.random();
-    let typeIdx = 0;
-    if (w >= 2 && roll < 0.25) typeIdx = 1;
-    else if (w >= 2 && roll < 0.45) typeIdx = 2;
+    let type = 1; // Chaser
+    if (roll < 0.28) type = 0; // Swarmer
+    else if (w >= 2 && roll < 0.52) type = 2; // Shooter
+    else if (w >= 2 && roll < 0.68) type = 3; // Tank
 
     const scale = 1 + (w - 1) * 0.22;
     const defs = [
-      { r: 15, hp: 36, spd: 118, dmg: 12, xp: 2 },
-      { r: 12, hp: 24, spd: 192, dmg: 11, xp: 2 },
-      { r: 16, hp: 34, spd: 92,  dmg: 12, xp: 3 }
+      { r: 12, hp: 22, spd: 195, dmg: 10, xp: 2 }, // Swarmer
+      { r: 15, hp: 38, spd: 125, dmg: 12, xp: 2 }, // Chaser
+      { r: 16, hp: 34, spd: 92,  dmg: 12, xp: 3 }, // Shooter
+      { r: 22, hp: 92, spd: 76,  dmg: 18, xp: 5 }  // Tank
     ];
-    const d = defs[typeIdx];
+    const d = defs[type];
     gameState.enemies.push({
-      id: nextId++, typeIdx, x, y, r: d.r,
+      id: nextId++, type, x, y, vx: 0, vy: 0, r: d.r,
       hp: Math.round(d.hp * scale), maxHp: Math.round(d.hp * scale),
       spd: d.spd + Math.min(45, w * 4),
       dmg: Math.round(d.dmg * (1 + (w - 1) * 0.1)),
-      xp: d.xp, shootCd: 1.4 + Math.random() * 1.2, flash: 0
+      xp: d.xp, shootCd: 1.4 + Math.random() * 1.1, flash: 0
     });
   }
 
@@ -1865,54 +1941,57 @@
       if (d < minD) { minD = d; nearest = p; }
     }
 
-    b.timer -= dt;
-    if (b.stateIdx === 0) { // idle
+    b.stateTimer -= dt;
+    if (b.state === 0) { // idle
       const ang = Math.atan2(nearest.y - b.y, nearest.x - b.x);
-      b.x += Math.cos(ang) * 78 * dt;
-      b.y += Math.sin(ang) * 78 * dt;
-      b.z = 0;
+      b.vx = Math.cos(ang) * 80;
+      b.vy = Math.sin(ang) * 80;
+      b.x += b.vx * dt; b.y += b.vy * dt; b.z = 0;
 
-      if (b.timer <= 0) {
+      if (b.stateTimer <= 0) {
         const atk = Math.floor(Math.random() * 3);
-        if (atk === 0) {
+        b.attackType = atk;
+        b.vx = 0; b.vy = 0;
+        Sound.play('telegraph');
+        if (atk === 0) { // Таран
           const a = Math.atan2(target.y - b.y, target.x - b.x);
           b.tx = Math.max(60, Math.min(ARENA_W - 60, b.x + Math.cos(a) * 560));
           b.ty = Math.max(60, Math.min(ARENA_H - 60, b.y + Math.sin(a) * 560));
           b.sx = b.x; b.sy = b.y; b.angle = a;
-          b.stateIdx = 1; b.dur = 1.05; b.timer = 1.05; // tele_charge
-        } else if (atk === 1) {
+          b.state = 1; b.stateDur = 1.05; b.stateTimer = 1.05;
+        } else if (atk === 1) { // Прыжок
           b.tx = Math.max(100, Math.min(ARENA_W - 100, target.x));
           b.ty = Math.max(100, Math.min(ARENA_H - 100, target.y));
           b.sx = b.x; b.sy = b.y;
-          b.stateIdx = 3; b.dur = 1.2; b.timer = 1.2; // tele_jump
-        } else {
+          b.state = 3; b.stateDur = 1.2; b.stateTimer = 1.2;
+        } else { // Круговой/веерный залп
           b.angle = Math.atan2(nearest.y - b.y, nearest.x - b.x);
-          b.stateIdx = 4; b.dur = 0.9; b.timer = 0.9; // tele_fan
+          b.state = 4; b.stateDur = 0.9; b.stateTimer = 0.9;
         }
       }
-    } else if (b.stateIdx === 1) { // tele_charge
-      if (b.timer <= 0) {
+    } else if (b.state === 1) { // tele_charge
+      if (b.stateTimer <= 0) {
         const dx = b.tx - b.x, dy = b.ty - b.y;
         const dist = Math.max(1, Math.hypot(dx, dy));
-        const spd = 840;
+        const spd = 850;
         b.vx = (dx / dist) * spd; b.vy = (dy / dist) * spd;
-        b.stateIdx = 2; b.dur = dist / spd; b.timer = dist / spd; // charge
+        b.state = 2; b.stateDur = dist / spd; b.stateTimer = dist / spd;
         Sound.play('dash');
       }
-    } else if (b.stateIdx === 2) { // charge
+    } else if (b.state === 2) { // charge
       b.x += b.vx * dt; b.y += b.vy * dt;
-      if (b.timer <= 0) {
-        b.vx = 0; b.vy = 0; b.stateIdx = 0; b.timer = 1.05;
+      if (b.stateTimer <= 0) {
+        b.vx = 0; b.vy = 0; b.state = 0; b.stateTimer = 1.05;
         cam.shake = Math.max(cam.shake, 8);
       }
-    } else if (b.stateIdx === 3) { // tele_jump
-      const p = Math.min(1, 1 - Math.max(0, b.timer) / b.dur);
+    } else if (b.state === 3) { // tele_jump
+      const p = Math.min(1, 1 - Math.max(0, b.stateTimer) / b.stateDur);
       b.x = b.sx + (b.tx - b.sx) * p;
       b.y = b.sy + (b.ty - b.sy) * p;
       b.z = Math.sin(p * Math.PI) * 185;
-      if (b.timer <= 0) {
+      if (b.stateTimer <= 0) {
         b.z = 0;
-        const rad = 130 + b.tier * 8;
+        const rad = 132 + b.tier * 8;
         for (const pl of gameState.players) {
           if (!pl.downed && pl.invuln <= 0 && Math.hypot(pl.x - b.x, pl.y - b.y) < rad + pl.r) {
             damagePlayer(pl, 28 + b.tier * 5);
@@ -1922,22 +2001,22 @@
         cam.shake = Math.max(cam.shake, 15);
         shockwaves.push({ x: b.x, y: b.y, r: 20, maxR: rad, life: 0.4 });
         spawnParticles(b.x, b.y, '#f43f5e', 24);
-        b.stateIdx = 0; b.timer = 1.2;
+        b.state = 0; b.stateTimer = 1.2;
       }
-    } else if (b.stateIdx === 4) { // tele_fan
-      if (b.timer <= 0) {
+    } else if (b.state === 4) { // tele_fan
+      if (b.stateTimer <= 0) {
         const count = 10 + Math.min(6, b.tier * 2);
         for (let i = 0; i < count; i++) {
           const a = b.angle + (i / count) * Math.PI * 2;
           gameState.bullets.push({
-            id: nextId++, team: 2,
+            id: nextId++, owner: 0,
             x: b.x + Math.cos(a) * b.r, y: b.y + Math.sin(a) * b.r,
-            vx: Math.cos(a) * 335, vy: Math.sin(a) * 335,
-            r: 9, dmg: 16 + b.tier * 3, life: 3.0, pierce: 0, hitIds: []
+            vx: Math.cos(a) * 340, vy: Math.sin(a) * 340,
+            r: 9, colorIdx: 2, dmg: 16 + b.tier * 3, life: 3.0, pierce: 0, hitIds: []
           });
         }
         Sound.play('shoot');
-        b.stateIdx = 0; b.timer = 1.1;
+        b.state = 0; b.stateTimer = 1.1;
       }
     }
 
@@ -1988,11 +2067,9 @@
 
   function stepHost(dt) {
     if (!gameState || !gameState.running || gameState.paused) return;
-    gameTime += dt;
 
     // 1. Игроки
     for (const p of gameState.players) {
-      const inp = p.id === 1 ? localInput : remoteInput;
       if (p.invuln > 0) p.invuln -= dt;
       if (p.dashCd > 0) p.dashCd = Math.max(0, p.dashCd - dt);
 
@@ -2004,7 +2081,7 @@
           if (p.reviveProg >= 1) {
             p.downed = false; p.hp = Math.round(p.maxHp * 0.5);
             p.invuln = 1.5; p.reviveProg = 0;
-            Sound.play('levelup');
+            Sound.play('revive');
             spawnParticles(p.x, p.y, '#10b981', 18);
             spawnFloatText(p.x, p.y - 24, 'ВОСКРЕШЁН!', '#10b981', true);
           }
@@ -2014,44 +2091,43 @@
         continue;
       }
 
-      if (inp.dash && p.dashCd <= 0) {
-        const len = Math.hypot(inp.mx, inp.my);
-        const ang = len > 0.1 ? Math.atan2(inp.my, inp.mx) : p.aimAngle;
-        p.dashVx = Math.cos(ang) * 780;
-        p.dashVy = Math.sin(ang) * 780;
-        p.dashTime = 0.18;
-        p.invuln = Math.max(p.invuln, 0.26);
-        p.dashCd = p.dashCdMax;
-        if (p.id === 1) Sound.play('dash');
-        spawnParticles(p.x, p.y, p.color, 8);
-      }
-      inp.dash = false;
+      if (p.id === 1) {
+        // Локальный Хост (И1)
+        if (localInput.dash && p.dashCd <= 0) {
+          const len = Math.hypot(localInput.mx, localInput.my);
+          const ang = len > 0.1 ? Math.atan2(localInput.my, localInput.mx) : p.aimAngle;
+          p.dashVx = Math.cos(ang) * 790;
+          p.dashVy = Math.sin(ang) * 790;
+          p.dashTime = 0.18;
+          p.invuln = Math.max(p.invuln, 0.28);
+          p.dashCd = p.dashCdMax;
+          Sound.play('dash');
+          spawnParticles(p.x, p.y, p.color, 8);
+        }
+        localInput.dash = false;
 
-      if (p.dashTime > 0) {
-        p.dashTime -= dt;
-        p.vx = p.dashVx; p.vy = p.dashVy;
-      } else {
-        p.vx = inp.mx * p.speed; p.vy = inp.my * p.speed;
-      }
-      p.x = Math.max(p.r, Math.min(ARENA_W - p.r, p.x + p.vx * dt));
-      p.y = Math.max(p.r, Math.min(ARENA_H - p.r, p.y + p.vy * dt));
-
-      // Орбитальные дроны
-      if (p.drones > 0) {
-        for (let d = 0; d < p.drones; d++) {
-          const da = gameTime * 3.4 + (d / p.drones) * Math.PI * 2;
-          const dx = p.x + Math.cos(da) * 58, dy = p.y + Math.sin(da) * 58;
-          for (let j = gameState.enemies.length - 1; j >= 0; j--) {
-            const e = gameState.enemies[j];
-            if (Math.hypot(dx - e.x, dy - e.y) < 12 + e.r) {
-              e.hp -= p.dmg * 1.4 * dt; e.flash = 0.08;
-              if (e.hp <= 0) killEnemy(e, j);
-            }
-          }
-          if (gameState.boss && gameState.boss.z < 50 && Math.hypot(dx - gameState.boss.x, dy - gameState.boss.y) < 12 + gameState.boss.r) {
-            gameState.boss.hp -= p.dmg * 1.4 * dt;
-            if (gameState.boss.hp <= 0) killBoss();
-          }
+        if (p.dashTime > 0) {
+          p.dashTime -= dt;
+          p.vx = p.dashVx; p.vy = p.dashVy;
+          trails.push({ x: p.x, y: p.y, col: p.color, life: 0.18 });
+        } else {
+          p.vx = localInput.mx * p.speed; p.vy = localInput.my * p.speed;
+        }
+        p.x = Math.max(p.r, Math.min(ARENA_W - p.r, p.x + p.vx * dt));
+        p.y = Math.max(p.r, Math.min(ARENA_H - p.r, p.y + p.vy * dt));
+      } else if (p2RemotePose.active) {
+        // OWNER-AUTHORITATIVE P2: применяем позу, присланную Клиентом!
+        const blend = 1 - Math.exp(-24 * dt);
+        p.x += (p2RemotePose.x - p.x) * blend;
+        p.y += (p2RemotePose.y - p.y) * blend;
+        p.vx = p2RemotePose.vx;
+        p.vy = p2RemotePose.vy;
+        if (p2RemotePose.dashing) {
+          p.dashTime = 0.1;
+          p.invuln = Math.max(p.invuln, 0.2);
+          trails.push({ x: p.x, y: p.y, col: p.color, life: 0.16 });
+        } else {
+          p.dashTime = 0;
         }
       }
 
@@ -2076,19 +2152,19 @@
             const ang = p.aimAngle + (i - (count - 1) / 2) * 0.14;
             const isCrit = Math.random() < p.critChance;
             gameState.bullets.push({
-              id: nextId++, team: 1,
+              id: nextId++, owner: p.id,
               x: p.x + Math.cos(ang) * 24, y: p.y + Math.sin(ang) * 24,
-              vx: Math.cos(ang) * 650, vy: Math.sin(ang) * 650,
-              r: isCrit ? 7 : 5,
+              vx: Math.cos(ang) * p.bulletSpeed, vy: Math.sin(ang) * p.bulletSpeed,
+              r: isCrit ? 7 : 5, colorIdx: isCrit ? 1 : 0,
               dmg: Math.round(p.dmg * (isCrit ? 2 : 1)),
               crit: isCrit, pierce: p.pierce, hitIds: [],
-              life: p.range / 650 + 0.15
+              life: p.range / p.bulletSpeed + 0.15
             });
           }
           if (p.id === 1) Sound.play('shoot');
         }
-      } else if (Math.hypot(inp.mx, inp.my) > 0.1) {
-        p.aimAngle = Math.atan2(inp.my, inp.mx);
+      } else if (Math.hypot(p.vx, p.vy) > 10) {
+        p.aimAngle = Math.atan2(p.vy, p.vx);
       }
     }
 
@@ -2116,20 +2192,23 @@
         if (d < minD) { minD = d; target = p; }
       }
       const ang = Math.atan2(target.y - e.y, target.x - e.x);
-      if (e.typeIdx === 2) {
-        if (minD > 260) { e.x += Math.cos(ang) * e.spd * dt; e.y += Math.sin(ang) * e.spd * dt; }
+      if (e.type === 2) {
+        if (minD > 260) {
+          e.vx = Math.cos(ang) * e.spd; e.vy = Math.sin(ang) * e.spd;
+          e.x += e.vx * dt; e.y += e.vy * dt;
+        } else { e.vx = 0; e.vy = 0; }
         e.shootCd -= dt;
         if (e.shootCd <= 0 && minD < 490) {
           e.shootCd = 2.05;
           gameState.bullets.push({
-            id: nextId++, team: 2, x: e.x, y: e.y,
+            id: nextId++, owner: 0, x: e.x, y: e.y,
             vx: Math.cos(ang) * 265, vy: Math.sin(ang) * 265,
-            r: 7, dmg: e.dmg, life: 2.5, pierce: 0, hitIds: []
+            r: 7, colorIdx: 2, dmg: e.dmg, life: 2.5, pierce: 0, hitIds: []
           });
         }
       } else {
-        e.x += Math.cos(ang) * e.spd * dt;
-        e.y += Math.sin(ang) * e.spd * dt;
+        e.vx = Math.cos(ang) * e.spd; e.vy = Math.sin(ang) * e.spd;
+        e.x += e.vx * dt; e.y += e.vy * dt;
       }
       for (const p of alive) {
         if (Math.hypot(p.x - e.x, p.y - e.y) < p.r + e.r) damagePlayer(p, e.dmg);
@@ -2143,7 +2222,7 @@
       if (b.life <= 0 || b.x < 0 || b.x > ARENA_W || b.y < 0 || b.y > ARENA_H) {
         gameState.bullets.splice(i, 1); continue;
       }
-      if (b.team === 1) {
+      if (b.owner !== 0) {
         let remove = false;
         for (let j = gameState.enemies.length - 1; j >= 0; j--) {
           const e = gameState.enemies[j];
@@ -2190,8 +2269,8 @@
       }
       if (nearest) {
         const ang = Math.atan2(nearest.y - g.y, nearest.x - g.x);
-        g.x += Math.cos(ang) * 450 * dt;
-        g.y += Math.sin(ang) * 450 * dt;
+        g.x += Math.cos(ang) * 460 * dt;
+        g.y += Math.sin(ang) * 460 * dt;
         if (minD < nearest.r + 12) {
           gameState.xp += g.val;
           gameState.gems.splice(i, 1);
@@ -2211,7 +2290,7 @@
     gameState.waveKills++;
     gameState.totalKills++;
     Sound.play('hit');
-    spawnParticles(e.x, e.y, ENEMY_COLORS[e.typeIdx], 10);
+    spawnParticles(e.x, e.y, ENEMY_COLORS[e.type], 10);
     gameState.gems.push({ id: nextId++, x: e.x, y: e.y, val: e.xp });
   }
 
@@ -2235,135 +2314,133 @@
     startWave(gameState.wave + 1);
   }
 
-  // ==================== 11. КЛИЕНТСКОЕ ПРЕДСКАЗАНИЕ (60 FPS) И КОМПАКТНАЯ СЕТЬ ====================
-  function stepClientPrediction(dt) {
+  // ==================== 11. OWNER-AUTHORITATIVE КЛИЕНТ (0 МС ЛАГА) + 60 FPS ЭКСТРАПОЛЯЦИЯ ====================
+  function stepClient(dt) {
     if (!clientWorld.active || clientWorld.paused) return;
-    gameTime += dt;
 
-    // 1. Мгновенная локальная симуляция Гостя (И2) — 0 мс отклика!
+    // 1. 100% ЛОКАЛЬНАЯ СИМУЛЯЦИЯ P2 (НИКОГДА НЕ ПЕРЕЗАПИСЫВАЕТСЯ ХОСТОМ!)
     const p2 = clientWorld.p2;
     if (p2) {
       if (p2.dashCd > 0) p2.dashCd = Math.max(0, p2.dashCd - dt);
-      if (!p2.dn) {
+      if (!p2.downed) {
         if (localInput.dash && p2.dashCd <= 0) {
           const len = Math.hypot(localInput.mx, localInput.my);
-          const ang = len > 0.1 ? Math.atan2(localInput.my, localInput.mx) : p2.a;
-          p2.dashVx = Math.cos(ang) * 780;
-          p2.dashVy = Math.sin(ang) * 780;
+          const ang = len > 0.1 ? Math.atan2(localInput.my, localInput.mx) : p2.aim;
+          p2.dashVx = Math.cos(ang) * 790;
+          p2.dashVy = Math.sin(ang) * 790;
           p2.dashTime = 0.18;
           p2.dashCd = p2.dashCdMax;
           Sound.play('dash');
-          spawnParticles(p2.x, p2.y, '#f59e0b', 8);
+          spawnParticles(p2.x, p2.y, '#fb923c', 8);
         }
+        localInput.dash = false;
+
         if (p2.dashTime > 0) {
           p2.dashTime -= dt;
           p2.vx = p2.dashVx; p2.vy = p2.dashVy;
+          trails.push({ x: p2.x, y: p2.y, col: '#fb923c', life: 0.18 });
         } else {
           p2.vx = localInput.mx * p2.speed;
           p2.vy = localInput.my * p2.speed;
         }
         p2.x = Math.max(18, Math.min(ARENA_W - 18, p2.x + p2.vx * dt));
         p2.y = Math.max(18, Math.min(ARENA_H - 18, p2.y + p2.vy * dt));
-        if (Math.hypot(localInput.mx, localInput.my) > 0.1) {
-          p2.a = Math.atan2(localInput.my, localInput.mx);
+
+        // Локальный авто-прицел индикатора турели P2
+        let target = null, bestD = 380;
+        for (const e of clientWorld.enemies.values()) {
+          const d = Math.hypot(e.x - p2.x, e.y - p2.y);
+          if (d < bestD) { bestD = d; target = e; }
         }
+        if (clientWorld.boss && Math.hypot(clientWorld.boss.x - p2.x, clientWorld.boss.y - p2.y) < bestD + 90) {
+          target = clientWorld.boss;
+        }
+        if (target) p2.aim = Math.atan2(target.y - p2.y, target.x - p2.x);
+        else if (Math.hypot(p2.vx, p2.vy) > 10) p2.aim = Math.atan2(p2.vy, p2.vx);
+      } else {
+        localInput.dash = false;
+        p2.vx = 0; p2.vy = 0;
       }
     }
 
-    // 2. Плавная 60 FPS интерполяция Хоста (И1), врагов и босса
-    const smooth = 1 - Math.exp(-16 * dt);
+    // 2. 60 FPS экстраполяция по скорости + плавное сглаживание к снапшоту
+    const blend = 1 - Math.exp(-15 * dt);
     const p1 = clientWorld.p1;
     if (p1) {
-      p1.tx += p1.vx * dt * 0.5;
-      p1.ty += p1.vy * dt * 0.5;
-      p1.x += (p1.tx - p1.x) * smooth;
-      p1.y += (p1.ty - p1.y) * smooth;
+      p1.tx += p1.vx * dt; p1.ty += p1.vy * dt;
+      p1.x += (p1.tx - p1.x) * blend;
+      p1.y += (p1.ty - p1.y) * blend;
+      if (p1.dashing) trails.push({ x: p1.x, y: p1.y, col: '#38bdf8', life: 0.16 });
     }
 
     for (const e of clientWorld.enemies.values()) {
-      e.x += (e.tx - e.x) * smooth;
-      e.y += (e.ty - e.y) * smooth;
+      e.tx += e.vx * dt; e.ty += e.vy * dt;
+      e.x += (e.tx - e.x) * blend;
+      e.y += (e.ty - e.y) * blend;
+      if (e.flash > 0) e.flash -= dt;
     }
 
     if (clientWorld.boss) {
       const b = clientWorld.boss;
-      b.x += (b.tx - b.x) * smooth;
-      b.y += (b.ty - b.y) * smooth;
-      b.z += (b.tz - b.z) * smooth;
-      if (b.timer > 0) b.timer = Math.max(0, b.timer - dt);
+      b.tx += b.vx * dt; b.ty += b.vy * dt;
+      b.x += (b.tx - b.x) * blend;
+      b.y += (b.ty - b.y) * blend;
+      b.z += (b.tz - b.z) * blend;
+      if (b.stateTimer > 0) b.stateTimer = Math.max(0, b.stateTimer - dt);
+      if (b.flash > 0) b.flash -= dt;
     }
 
-    // 3. Экстраполяция снарядов по их скорости (vx, vy) для идеальных 60 FPS
     for (const bu of clientWorld.bullets.values()) {
-      bu.x += bu.vx * dt;
-      bu.y += bu.vy * dt;
-      bu.tx += bu.vx * dt;
-      bu.ty += bu.vy * dt;
+      bu.x += bu.vx * dt; bu.y += bu.vy * dt;
+      bu.tx += bu.vx * dt; bu.ty += bu.vy * dt;
       bu.x += (bu.tx - bu.x) * 0.25;
       bu.y += (bu.ty - bu.y) * 0.25;
     }
   }
 
-  function sendClientInputNow() {
-    if (mode !== 'client' || !Net.paired) return;
-    const mx100 = Math.round(localInput.mx * 100);
-    const my100 = Math.round(localInput.my * 100);
-    const d = localInput.dash ? 1 : 0;
-    Net.sendFast([0, mx100, my100, d]);
-    localInput.lastSentMx = mx100;
-    localInput.lastSentMy = my100;
-    localInput.dash = false;
-  }
-
   let netTimer = 0;
   function stepNetwork(dt) {
-    const hz = Net.p2pReady ? 30 : 15;
+    const hz = Net.p2pReady ? 30 : 12;
     netTimer += dt;
-
-    if (mode === 'client' && Net.paired) {
-      const mx100 = Math.round(localInput.mx * 100);
-      const my100 = Math.round(localInput.my * 100);
-      const changed = Math.abs(mx100 - localInput.lastSentMx) > 4 || Math.abs(my100 - localInput.lastSentMy) > 4;
-      if (localInput.dash || (changed && netTimer >= 0.016) || netTimer >= 1 / hz) {
-        netTimer = 0;
-        sendClientInputNow();
-      }
-      return;
-    }
-
     if (netTimer < 1 / hz) return;
     netTimer = 0;
 
-    if (mode === 'host' && Net.paired && gameState) {
-      // Компактная сериализация в массивы (в 5-8 раз меньше JSON-объектов!)
-      // [seq, wave, wk, wg, lv, xp, xn, tk, playersArr, enemiesArr, bossArr, bulletsArr, gemsArr]
-      const pArr = gameState.players.map(p => [
-        p.id, p.x | 0, p.y | 0, p.vx | 0, p.vy | 0,
-        Math.ceil(p.hp), p.maxHp,
-        Math.round((p.dashCd / Math.max(0.01, p.dashCdMax)) * 100),
-        Math.round(p.aimAngle * 100),
-        p.downed ? 1 : 0,
-        Math.round(p.reviveProg * 100),
-        p.id === 2 ? remoteInput.seqAck : 0,
-        p.drones,
-        p.speed | 0,
-        Math.round(p.dashCdMax * 100),
-        p.dashTime > 0 ? 1 : 0
+    if (mode === 'client' && Net.paired && clientWorld.active) {
+      const p2 = clientWorld.p2;
+      // Отправляем позу P2 на Хост: [seq, x, y, vx, vy, aim100, dashing, dashCd100]
+      Net.sendFast([
+        0, p2.x | 0, p2.y | 0, p2.vx | 0, p2.vy | 0,
+        Math.round(p2.aim * 100), p2.dashTime > 0 ? 1 : 0, Math.round(p2.dashCd * 100)
       ]);
+      return;
+    }
+
+    if (mode === 'host' && Net.paired && gameState) {
+      const p1 = gameState.players[0];
+      const p2 = gameState.players[1];
+      const p1Arr = [
+        p1.x | 0, p1.y | 0, p1.vx | 0, p1.vy | 0, Math.round(p1.aimAngle * 100),
+        Math.ceil(p1.hp), p1.maxHp, p1.downed ? 1 : 0, p1.dashTime > 0 ? 1 : 0,
+        p1.invuln > 0 ? 1 : 0, Math.round(p1.reviveProg * 100)
+      ];
+      // Для P2 хост шлёт ТОЛЬКО статус (HP, downed, revive, invuln) — НИКАКИХ координат x, y!
+      const p2Stat = p2 ? [
+        Math.ceil(p2.hp), p2.maxHp, p2.downed ? 1 : 0, p2.invuln > 0 ? 1 : 0, Math.round(p2.reviveProg * 100)
+      ] : null;
 
       const eArr = gameState.enemies.map(e => [
-        e.id, e.typeIdx, e.x | 0, e.y | 0, Math.ceil(e.hp), e.maxHp, e.flash > 0 ? 1 : 0
+        e.id, e.type, e.x | 0, e.y | 0, e.vx | 0, e.vy | 0, Math.ceil(e.hp), e.maxHp, e.r
       ]);
 
       const b = gameState.boss;
       const bArr = b ? [
-        1, b.x | 0, b.y | 0, b.z | 0, Math.ceil(b.hp), b.maxHp,
-        b.stateIdx, Math.round(Math.max(0, b.timer) * 100), Math.round(b.dur * 100),
-        b.tx | 0, b.ty | 0, Math.round(b.angle * 100), b.tier, b.flash > 0 ? 1 : 0
+        b.id, b.nameIdx, b.x | 0, b.y | 0, b.vx | 0, b.vy | 0, Math.ceil(b.hp), b.maxHp, b.r,
+        b.state, Math.round(Math.max(0, b.stateTimer) * 100), Math.round(b.stateDur * 100),
+        b.tx | 0, b.ty | 0, Math.round(b.angle * 100), b.attackType, b.z | 0, b.tier
       ] : null;
 
       const buArr = gameState.bullets.map(bu => [
-        bu.id, bu.team === 2 ? 1 : 0, bu.x | 0, bu.y | 0, bu.vx | 0, bu.vy | 0, bu.r
+        bu.id, bu.owner, bu.x | 0, bu.y | 0, bu.vx | 0, bu.vy | 0, bu.r, bu.colorIdx
       ]);
 
       const gArr = gameState.gems.map(g => [g.id, g.x | 0, g.y | 0, g.val]);
@@ -2372,145 +2449,140 @@
         0,
         gameState.wave, gameState.waveKills, gameState.waveGoal,
         gameState.level, gameState.xp, gameState.xpNeed, gameState.totalKills,
-        pArr, eArr, bArr, buArr, gArr
+        p1Arr, p2Stat, eArr, bArr, buArr, gArr
       ]);
     }
   }
 
-  // Приём быстрых кадров (снапшоты на клиенте, ввод на хосте)
   Net.onFastMsg = (arr) => {
     if (mode === 'host') {
-      // [seq, mx100, my100, dash]
-      remoteInput.seqAck = arr[0];
-      remoteInput.mx = (arr[1] || 0) / 100;
-      remoteInput.my = (arr[2] || 0) / 100;
-      if (arr[3]) remoteInput.dash = true;
+      // [seq, x, y, vx, vy, aim100, dashing, dashCd100]
+      p2RemotePose.active = true;
+      p2RemotePose.x = Math.max(18, Math.min(ARENA_W - 18, arr[1] || 0));
+      p2RemotePose.y = Math.max(18, Math.min(ARENA_H - 18, arr[2] || 0));
+      p2RemotePose.vx = arr[3] || 0;
+      p2RemotePose.vy = arr[4] || 0;
+      p2RemotePose.aim = (arr[5] || 0) / 100;
+      p2RemotePose.dashing = !!arr[6];
+      p2RemotePose.dashCd = (arr[7] || 0) / 100;
       return;
     }
 
     if (mode === 'client' && clientWorld.active) {
-      // [seq, wave, wk, wg, lv, xp, xn, tk, pArr, eArr, bArr, buArr, gArr]
-      const [, w, wk, wg, lv, xp, xn, tk, pArr, eArr, bArr, buArr, gArr] = arr;
+      const [, w, wk, wg, lv, xp, xn, tk, p1Arr, p2Stat, eArr, bArr, buArr, gArr] = arr;
       if (xp > clientWorld.xp && lv === clientWorld.level) Sound.play('xp');
       clientWorld.wave = w; clientWorld.waveKills = wk; clientWorld.waveGoal = wg;
       clientWorld.level = lv; clientWorld.xp = xp; clientWorld.xpNeed = xn; clientWorld.totalKills = tk;
 
-      // Игроки
-      for (const p of pArr) {
-        const [id, x, y, vx, vy, hp, mhp, cdPct, a100, dn, rv100, , dr, spd, cdm100, dtFlag] = p;
-        if (id === 1) {
-          const p1 = clientWorld.p1;
-          if (hp < p1.hp) {
-            spawnParticles(p1.x, p1.y, '#38bdf8', 8);
-            spawnFloatText(p1.x, p1.y - 20, `-${p1.hp - hp}`, '#f43f5e', false);
-          }
-          p1.tx = x; p1.ty = y; p1.vx = vx; p1.vy = vy;
-          p1.hp = hp; p1.mhp = mhp; p1.cdPct = cdPct; p1.a = a100 / 100;
-          p1.dn = dn; p1.rv = rv100 / 100; p1.dr = dr; p1.dt = dtFlag;
-        } else if (id === 2) {
-          const p2 = clientWorld.p2;
-          if (hp < p2.hp) {
-            Sound.play('hit');
-            cam.shake = Math.max(cam.shake, 6);
-            spawnParticles(p2.x, p2.y, '#f59e0b', 10);
-            spawnFloatText(p2.x, p2.y - 20, `-${p2.hp - hp}`, '#f43f5e', false);
-          }
-          if (p2.dn && !dn) {
-            Sound.play('levelup');
-            spawnParticles(p2.x, p2.y, '#10b981', 16);
-            spawnFloatText(p2.x, p2.y - 24, 'ВОСКРЕШЁН!', '#10b981', true);
-          }
-          // Мягкая коррекция позиции (Soft Reconciliation) — без рывков!
-          const dist = Math.hypot(x - p2.x, y - p2.y);
-          const blend = dist < 40 ? 0.12 : (dist < 120 ? 0.25 : 0.45);
-          p2.x += (x - p2.x) * blend;
-          p2.y += (y - p2.y) * blend;
-          p2.hp = hp; p2.mhp = mhp;
-          p2.dn = dn; p2.rv = rv100 / 100; p2.dr = dr;
-          p2.speed = spd || 260;
-          p2.dashCdMax = (cdm100 || 220) / 100;
-          // Если не на локальном рывке, мягко синхронизируем угол прицела
-          if (Math.hypot(localInput.mx, localInput.my) <= 0.1) p2.a = a100 / 100;
+      // P1
+      if (p1Arr) {
+        const p1 = clientWorld.p1;
+        const [x, y, vx, vy, a100, hp, mhp, dn, dsh, inv, rv100] = p1Arr;
+        if (hp < p1.hp) {
+          spawnParticles(p1.x, p1.y, '#38bdf8', 8);
+          spawnFloatText(p1.x, p1.y - 20, `-${p1.hp - hp}`, '#f43f5e', false);
         }
+        p1.tx = x; p1.ty = y; p1.vx = vx; p1.vy = vy; p1.aim = a100 / 100;
+        p1.hp = hp; p1.maxHp = mhp; p1.downed = !!dn; p1.dashing = !!dsh; p1.invuln = inv; p1.reviveProg = rv100 / 100;
       }
 
-      // Враги + локальный расчёт урона и частиц при падении HP
+      // P2 статус (координаты p2.x, p2.y НЕ ТРОГАЕМ!)
+      if (p2Stat) {
+        const p2 = clientWorld.p2;
+        const [hp, mhp, dn, inv, rv100] = p2Stat;
+        if (hp < p2.hp) {
+          Sound.play('hit');
+          cam.shake = Math.max(cam.shake, 6);
+          spawnParticles(p2.x, p2.y, '#fb923c', 10);
+          spawnFloatText(p2.x, p2.y - 20, `-${p2.hp - hp}`, '#f43f5e', false);
+        }
+        if (p2.downed && !dn) {
+          Sound.play('revive');
+          spawnParticles(p2.x, p2.y, '#10b981', 18);
+          spawnFloatText(p2.x, p2.y - 24, 'ВОСКРЕШЁН!', '#10b981', true);
+        }
+        p2.hp = hp; p2.maxHp = mhp; p2.downed = !!dn; p2.invuln = inv; p2.reviveProg = rv100 / 100;
+      }
+
+      // Враги
       const seenE = new Set();
       for (const e of eArr) {
-        const [id, typeIdx, x, y, hp, mhp, fl] = e;
+        const [id, type, x, y, vx, vy, hp, mhp, r] = e;
         seenE.add(id);
         let cur = clientWorld.enemies.get(id);
         if (!cur) {
-          cur = { id, typeIdx, x, y, tx: x, ty: y, hp, mhp, fl };
+          cur = { id, type, x, y, tx: x, ty: y, vx, vy, hp, maxHp: mhp, r, flash: 0 };
           clientWorld.enemies.set(id, cur);
         } else {
           if (hp < cur.hp) {
-            spawnParticles(cur.x, cur.y, ENEMY_COLORS[typeIdx], 4);
+            cur.flash = 0.1;
+            spawnParticles(cur.x, cur.y, ENEMY_COLORS[type], 4);
             spawnFloatText(cur.x, cur.y - 12, String(cur.hp - hp), '#fff', (cur.hp - hp) >= 40);
           }
-          cur.tx = x; cur.ty = y; cur.hp = hp; cur.mhp = mhp; cur.fl = fl;
+          cur.tx = x; cur.ty = y; cur.vx = vx; cur.vy = vy; cur.hp = hp; cur.maxHp = mhp;
         }
       }
       for (const [id, cur] of clientWorld.enemies) {
         if (!seenE.has(id)) {
           Sound.play('hit');
-          spawnParticles(cur.x, cur.y, ENEMY_COLORS[cur.typeIdx], 10);
+          spawnParticles(cur.x, cur.y, ENEMY_COLORS[cur.type], 10);
           clientWorld.enemies.delete(id);
         }
       }
 
-      // Босс + локальные эффекты приземления и урона
-      if (bArr && bArr[0]) {
-        const [, x, y, z, hp, mhp, stateIdx, timer100, dur100, tx, ty, ang100, tier, fl] = bArr;
+      // Босс
+      if (bArr) {
+        const [id, nameIdx, x, y, vx, vy, hp, mhp, r, st, stT100, stD100, atx, aty, ang100, atkT, z, tier] = bArr;
         if (!clientWorld.boss) {
-          clientWorld.boss = { x, y, z, tx: x, ty: y, tz: z, hp, mhp, stateIdx, timer: timer100 / 100, dur: dur100 / 100, atx: tx, aty: ty, angle: ang100 / 100, tier, fl };
+          clientWorld.boss = { id, nameIdx, x, y, tx: x, ty: y, vx, vy, hp, maxHp: mhp, r, state: st, stateTimer: stT100 / 100, stateDur: Math.max(0.1, stD100 / 100), atx, aty, angle: ang100 / 100, attackType: atkT, z, tz: z, tier, flash: 0 };
         } else {
           const b = clientWorld.boss;
           if (hp < b.hp) {
+            b.flash = 0.08;
             spawnParticles(b.x, b.y, '#fbbf24', 5);
             spawnFloatText(b.x + (Math.random() - 0.5) * 30, b.y - 30, String(b.hp - hp), '#fff', (b.hp - hp) >= 40);
           }
-          if (clientWorld.lastBossState === 3 && stateIdx === 0) {
+          if (clientWorld.lastBossState === 3 && st === 0) {
             Sound.play('slam');
             cam.shake = Math.max(cam.shake, 15);
-            shockwaves.push({ x, y, r: 20, maxR: 130 + tier * 8, life: 0.4 });
+            shockwaves.push({ x, y, r: 20, maxR: 132 + tier * 8, life: 0.4 });
             spawnParticles(x, y, '#f43f5e', 24);
-          } else if (clientWorld.lastBossState === 1 && stateIdx === 2) {
+          } else if (clientWorld.lastBossState === 0 && (st === 1 || st === 3 || st === 4)) {
+            Sound.play('telegraph');
+          } else if (clientWorld.lastBossState === 1 && st === 2) {
             Sound.play('dash');
           }
-          b.tx = x; b.ty = y; b.tz = z; b.hp = hp; b.mhp = mhp;
-          b.stateIdx = stateIdx; b.timer = timer100 / 100; b.dur = Math.max(0.1, dur100 / 100);
-          b.atx = tx; b.aty = ty; b.angle = ang100 / 100; b.tier = tier; b.fl = fl;
+          b.tx = x; b.ty = y; b.vx = vx; b.vy = vy; b.hp = hp; b.maxHp = mhp;
+          b.state = st; b.stateTimer = stT100 / 100; b.stateDur = Math.max(0.1, stD100 / 100);
+          b.atx = atx; b.aty = aty; b.angle = ang100 / 100; b.attackType = atkT; b.tz = z; b.tier = tier;
         }
-        clientWorld.lastBossState = stateIdx;
-      } else {
-        if (clientWorld.boss) {
-          Sound.play('slam');
-          cam.shake = Math.max(cam.shake, 18);
-          spawnParticles(clientWorld.boss.x, clientWorld.boss.y, '#fbbf24', 36);
-          clientWorld.boss = null;
-        }
+        clientWorld.lastBossState = st;
+      } else if (clientWorld.boss) {
+        Sound.play('slam');
+        cam.shake = Math.max(cam.shake, 18);
+        spawnParticles(clientWorld.boss.x, clientWorld.boss.y, '#fbbf24', 36);
+        clientWorld.boss = null;
       }
 
-      // Снаряды + локальный звук выстрела для новых ID
+      // Снаряды
       const seenB = new Set();
-      let newFriendlyShot = false;
+      let newShot = false;
       for (const bu of buArr) {
-        const [id, isEnemy, x, y, vx, vy, r] = bu;
+        const [id, owner, x, y, vx, vy, r, colorIdx] = bu;
         seenB.add(id);
         let cur = clientWorld.bullets.get(id);
         if (!cur) {
-          cur = { id, isEnemy, x, y, tx: x, ty: y, vx, vy, r };
+          cur = { id, owner, x, y, tx: x, ty: y, vx, vy, r, colorIdx };
           clientWorld.bullets.set(id, cur);
-          if (!isEnemy && !clientWorld.seenBullets.has(id)) {
+          if (owner !== 0 && !clientWorld.seenBullets.has(id)) {
             clientWorld.seenBullets.add(id);
-            newFriendlyShot = true;
+            newShot = true;
           }
         } else {
           cur.tx = x; cur.ty = y; cur.vx = vx; cur.vy = vy;
         }
       }
-      if (newFriendlyShot) Sound.play('shoot');
+      if (newShot) Sound.play('shoot');
       for (const id of clientWorld.bullets.keys()) {
         if (!seenB.has(id)) clientWorld.bullets.delete(id);
       }
@@ -2528,7 +2600,6 @@
     }
   };
 
-  // Приём надёжных событий (старт, волны, апгрейды, конец игры)
   Net.onRelMsg = (msg) => {
     if (mode === 'host') {
       if (msg.t === 'upg_pick' && gameState && gameState.upgrade) {
@@ -2544,13 +2615,14 @@
         upgradeOverlay.classList.add('hidden');
         hud.classList.remove('hidden');
         p2Mini.classList.remove('hidden');
-        particles = []; shockwaves = []; floatTexts = [];
+        particles = []; shockwaves = []; floatTexts = []; trails = [];
         resetClientWorld();
         updateNetBadge();
-        showBanner('ВОЛНА 1', 'Кооператив начался!', '#f59e0b');
+        showPortraitHintOnce();
+        showBanner('ВОЛНА 1', 'Кооператив начался!', '#fb923c');
       } else if (msg.t === 'wave') {
         if (msg.boss) {
-          Sound.play('roar');
+          Sound.play('telegraph');
           showBanner(`БОСС: ${msg.boss}`, `Волна ${msg.w} — Уклоняйтесь от красных зон!`, '#f43f5e');
         } else {
           showBanner(`ВОЛНА ${msg.w}`, `Уничтожьте ${msg.goal || 12} врагов`, '#38bdf8');
@@ -2558,9 +2630,16 @@
       } else if (msg.t === 'upg_open') {
         clientWorld.paused = true;
         Sound.play('levelup');
-        openUpgradeModal(msg.c, false);
+        openUpgradeModal(msg.c, true);
+      } else if (msg.t === 'partner_picked') {
+        partnerStatus.className = 'partner-status done';
+        partnerStatus.textContent = 'Напарник выбрал ✓';
       } else if (msg.t === 'upg_close') {
         clientWorld.paused = false;
+        if (clientWorld.p2) {
+          if (msg.spd) clientWorld.p2.speed = msg.spd;
+          if (msg.cdm) clientWorld.p2.dashCdMax = msg.cdm / 100;
+        }
         upgradeOverlay.classList.add('hidden');
       } else if (msg.t === 'gameover') {
         clientWorld.active = false;
@@ -2587,6 +2666,10 @@
       const p = particles[i];
       p.x += p.vx * dt; p.y += p.vy * dt; p.vx *= 0.92; p.vy *= 0.92; p.life -= dt;
       if (p.life <= 0) particles.splice(i, 1);
+    }
+    for (let i = trails.length - 1; i >= 0; i--) {
+      trails[i].life -= dt;
+      if (trails[i].life <= 0) trails.splice(i, 1);
     }
     for (let i = shockwaves.length - 1; i >= 0; i--) {
       const s = shockwaves[i];
@@ -2616,14 +2699,14 @@
         level: clientWorld.level, xp: clientWorld.xp, xpNeed: clientWorld.xpNeed,
         players: [
           clientWorld.p1,
-          { id: 2, x: p2.x, y: p2.y, hp: p2.hp, mhp: p2.mhp, cdPct: Math.round((p2.dashCd / Math.max(0.01, p2.dashCdMax)) * 100), a: p2.a, dn: p2.dn, rv: p2.rv, dr: p2.dr, dt: p2.dashTime > 0 ? 1 : 0 }
+          { id: 2, x: p2.x, y: p2.y, hp: p2.hp, maxHp: p2.maxHp, aim: p2.aim, downed: p2.downed, reviveProg: p2.reviveProg, dashing: p2.dashTime > 0, cdPct: Math.round((p2.dashCd / Math.max(0.01, p2.dashCdMax)) * 100) }
         ],
         enemies: Array.from(clientWorld.enemies.values()),
         boss: b ? {
-          x: b.x, y: b.y, z: b.z, r: 44, hp: b.hp, mhp: b.mhp,
-          n: BOSS_NAMES[(b.tier - 1) % BOSS_NAMES.length],
-          stateIdx: b.stateIdx, prog: Math.min(1, 1 - b.timer / Math.max(0.1, b.dur)),
-          atx: b.atx, aty: b.aty, angle: b.angle, tier: b.tier, fl: b.fl
+          x: b.x, y: b.y, z: b.z, r: b.r, hp: b.hp, maxHp: b.maxHp,
+          name: BOSS_NAMES[b.nameIdx % BOSS_NAMES.length],
+          state: b.state, prog: Math.min(1, 1 - b.stateTimer / Math.max(0.1, b.stateDur)),
+          atx: b.atx, aty: b.aty, angle: b.angle, tier: b.tier, flash: b.flash > 0
         } : null,
         bullets: Array.from(clientWorld.bullets.values()),
         gems: Array.from(clientWorld.gems.values())
@@ -2636,19 +2719,18 @@
       wave: gameState.wave, waveKills: gameState.waveKills, waveGoal: gameState.waveGoal,
       level: gameState.level, xp: gameState.xp, xpNeed: gameState.xpNeed,
       players: gameState.players.map(p => ({
-        id: p.id, x: p.x, y: p.y, hp: p.hp, mhp: p.maxHp,
-        cdPct: Math.round((p.dashCd / Math.max(0.01, p.dashCdMax)) * 100),
-        dn: p.downed ? 1 : 0, rv: p.reviveProg, a: p.aimAngle, dt: p.dashTime > 0 ? 1 : 0, dr: p.drones
+        id: p.id, x: p.x, y: p.y, hp: p.hp, maxHp: p.maxHp, aim: p.aimAngle,
+        downed: p.downed, reviveProg: p.reviveProg, dashing: p.dashTime > 0,
+        cdPct: Math.round((p.dashCd / Math.max(0.01, p.dashCdMax)) * 100)
       })),
-      enemies: gameState.enemies.map(e => ({
-        id: e.id, typeIdx: e.typeIdx, x: e.x, y: e.y, hp: e.hp, mhp: e.maxHp, fl: e.flash > 0 ? 1 : 0
-      })),
+      enemies: gameState.enemies,
       boss: b ? {
-        x: b.x, y: b.y, z: b.z, r: b.r, hp: b.hp, mhp: b.maxHp, n: b.name,
-        stateIdx: b.stateIdx, prog: Math.min(1, 1 - Math.max(0, b.timer) / Math.max(0.1, b.dur)),
-        atx: b.tx, aty: b.ty, angle: b.angle, tier: b.tier, fl: b.flash > 0 ? 1 : 0
+        x: b.x, y: b.y, z: b.z, r: b.r, hp: b.hp, maxHp: b.maxHp,
+        name: BOSS_NAMES[b.nameIdx % BOSS_NAMES.length],
+        state: b.state, prog: Math.min(1, 1 - Math.max(0, b.stateTimer) / Math.max(0.1, b.stateDur)),
+        atx: b.tx, aty: b.ty, angle: b.angle, tier: b.tier, flash: b.flash > 0
       } : null,
-      bullets: gameState.bullets.map(bu => ({ x: bu.x, y: bu.y, r: bu.r, isEnemy: bu.team === 2 ? 1 : 0 })),
+      bullets: gameState.bullets,
       gems: gameState.gems
     };
   }
@@ -2660,16 +2742,16 @@
     if (rs.boss) {
       waveProgress.textContent = 'БОСС!';
       bossBarWrap.classList.remove('hidden');
-      bossNameEl.textContent = rs.boss.n;
-      bossHpFill.style.width = Math.max(0, (rs.boss.hp / rs.boss.mhp) * 100) + '%';
+      bossNameEl.textContent = rs.boss.name;
+      bossHpFill.style.width = Math.max(0, (rs.boss.hp / rs.boss.maxHp) * 100) + '%';
     } else {
       waveProgress.textContent = `Враги: ${rs.waveKills}/${rs.waveGoal}`;
       bossBarWrap.classList.add('hidden');
     }
     const p1 = rs.players.find(p => p.id === 1);
     const p2 = rs.players.find(p => p.id === 2);
-    if (p1) { p1HpBar.style.width = Math.max(0, (p1.hp / p1.mhp) * 100) + '%'; p1HpTxt.textContent = p1.dn ? 'НОК' : Math.ceil(p1.hp); }
-    if (p2) { p2HpBar.style.width = Math.max(0, (p2.hp / p2.mhp) * 100) + '%'; p2HpTxt.textContent = p2.dn ? 'НОК' : Math.ceil(p2.hp); }
+    if (p1) { p1HpBar.style.width = Math.max(0, (p1.hp / p1.maxHp) * 100) + '%'; p1HpTxt.textContent = p1.downed ? 'НОК' : Math.ceil(p1.hp); }
+    if (p2) { p2HpBar.style.width = Math.max(0, (p2.hp / p2.maxHp) * 100) + '%'; p2HpTxt.textContent = p2.downed ? 'НОК' : Math.ceil(p2.hp); }
     const me = rs.players.find(p => p.id === (mode === 'client' ? 2 : 1));
     if (me) {
       dashCdCircle.style.strokeDashoffset = ((me.cdPct / 100) * 289).toFixed(1);
@@ -2686,17 +2768,23 @@
     const myId = mode === 'client' ? 2 : 1;
     const me = rs.players.find(p => p.id === myId) || rs.players[0];
     if (me) {
-      const camLerp = 1 - Math.exp(-10 * dt);
-      cam.x += (me.x - cam.x) * camLerp;
-      cam.y += (me.y - cam.y) * camLerp;
+      const camLerp = 1 - Math.exp(-12 * dt);
+      let targetX = me.x, targetY = me.y;
+      if (ARENA_W > viewW) targetX = Math.max(viewW / 2 - 40, Math.min(ARENA_W - viewW / 2 + 40, targetX));
+      else targetX = ARENA_W / 2;
+      if (ARENA_H > viewH) targetY = Math.max(viewH / 2 - 40, Math.min(ARENA_H - viewH / 2 + 40, targetY));
+      else targetY = ARENA_H / 2;
+      cam.x += (targetX - cam.x) * camLerp;
+      cam.y += (targetY - cam.y) * camLerp;
     }
+
     const sx = (Math.random() - 0.5) * cam.shake;
     const sy = (Math.random() - 0.5) * cam.shake;
 
     ctx.save();
     ctx.translate(Math.round(viewW / 2 - cam.x + sx), Math.round(viewH / 2 - cam.y + sy));
 
-    // Арена и сетка
+    // Арена и неоновая сетка
     ctx.fillStyle = '#0b1120';
     ctx.fillRect(0, 0, ARENA_W, ARENA_H);
     ctx.strokeStyle = 'rgba(56, 189, 248, 0.08)';
@@ -2712,7 +2800,7 @@
     ctx.strokeRect(0, 0, ARENA_W, ARENA_H);
     ctx.shadowBlur = 0;
 
-    // Телеграфы босса (рисуются локально в 60 FPS)
+    // Телеграфы босса
     if (rs.boss) drawBossTelegraph(rs.boss);
 
     // Ударные волны
@@ -2721,6 +2809,14 @@
       ctx.lineWidth = 6;
       ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.stroke();
     }
+
+    // Послесвечение рывка
+    for (const tr of trails) {
+      ctx.globalAlpha = Math.max(0, tr.life * 2.5);
+      ctx.fillStyle = tr.col;
+      ctx.beginPath(); ctx.arc(tr.x, tr.y, 16, 0, Math.PI * 2); ctx.fill();
+    }
+    ctx.globalAlpha = 1;
 
     // Кристаллы опыта
     ctx.fillStyle = '#fbbf24';
@@ -2733,14 +2829,13 @@
 
     // Враги
     for (const e of rs.enemies) {
-      const r = ENEMY_RADII[e.typeIdx] || 15;
-      ctx.fillStyle = e.fl ? '#ffffff' : (ENEMY_COLORS[e.typeIdx] || '#fb7185');
-      ctx.beginPath(); ctx.arc(e.x, e.y, r, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = e.flash > 0 ? '#ffffff' : (ENEMY_COLORS[e.type] || '#fb7185');
+      ctx.beginPath(); ctx.arc(e.x, e.y, e.r, 0, Math.PI * 2); ctx.fill();
       ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 2; ctx.stroke();
-      if (e.hp < e.mhp) {
-        const bw = r * 2;
-        ctx.fillStyle = 'rgba(0,0,0,0.6)'; ctx.fillRect(e.x - bw / 2, e.y - r - 10, bw, 4);
-        ctx.fillStyle = '#f43f5e'; ctx.fillRect(e.x - bw / 2, e.y - r - 10, bw * Math.max(0, e.hp / e.mhp), 4);
+      if (e.hp < e.maxHp) {
+        const bw = e.r * 2;
+        ctx.fillStyle = 'rgba(0,0,0,0.6)'; ctx.fillRect(e.x - bw / 2, e.y - e.r - 10, bw, 4);
+        ctx.fillStyle = '#f43f5e'; ctx.fillRect(e.x - bw / 2, e.y - e.r - 10, bw * Math.max(0, e.hp / e.maxHp), 4);
       }
     }
 
@@ -2752,7 +2847,7 @@
       const by = b.y - (b.z || 0);
       ctx.save();
       ctx.shadowColor = '#f43f5e'; ctx.shadowBlur = 22;
-      ctx.fillStyle = b.fl ? '#ffffff' : '#be123c';
+      ctx.fillStyle = b.flash ? '#ffffff' : '#be123c';
       ctx.beginPath(); ctx.arc(b.x, by, b.r, 0, Math.PI * 2); ctx.fill();
       ctx.lineWidth = 4; ctx.strokeStyle = '#fda4af'; ctx.stroke();
       ctx.fillStyle = '#fde047';
@@ -2762,36 +2857,20 @@
 
     // Игроки
     for (const p of rs.players) {
-      const col = p.id === 1 ? '#38bdf8' : '#f59e0b';
-      if (p.dn) {
+      const col = p.id === 1 ? '#38bdf8' : '#fb923c';
+      if (p.downed) {
         ctx.strokeStyle = 'rgba(16, 185, 129, 0.45)'; ctx.lineWidth = 3; ctx.setLineDash([8, 6]);
         ctx.beginPath(); ctx.arc(p.x, p.y, REVIVE_RADIUS, 0, Math.PI * 2); ctx.stroke();
         ctx.setLineDash([]);
-        if (p.rv > 0) {
+        if (p.reviveProg > 0) {
           ctx.strokeStyle = '#10b981'; ctx.lineWidth = 5;
-          ctx.beginPath(); ctx.arc(p.x, p.y, REVIVE_RADIUS, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * p.rv); ctx.stroke();
+          ctx.beginPath(); ctx.arc(p.x, p.y, REVIVE_RADIUS, -Math.PI / 2, -Math.PI / 2 + Math.PI * 2 * p.reviveProg); ctx.stroke();
         }
         ctx.fillStyle = 'rgba(148, 163, 184, 0.5)';
         ctx.beginPath(); ctx.arc(p.x, p.y, 18, 0, Math.PI * 2); ctx.fill();
         ctx.fillStyle = '#fff'; ctx.font = 'bold 12px sans-serif'; ctx.textAlign = 'center';
         ctx.fillText('ПОДНЯТЬ', p.x, p.y - 26);
         continue;
-      }
-
-      if (p.dt) {
-        ctx.fillStyle = col; ctx.globalAlpha = 0.28;
-        ctx.beginPath(); ctx.arc(p.x, p.y, 26, 0, Math.PI * 2); ctx.fill();
-        ctx.globalAlpha = 1;
-      }
-
-      if (p.dr > 0) {
-        for (let d = 0; d < p.dr; d++) {
-          const da = gameTime * 3.4 + (d / p.dr) * Math.PI * 2;
-          const dx = p.x + Math.cos(da) * 58, dy = p.y + Math.sin(da) * 58;
-          ctx.fillStyle = '#e2e8f0';
-          ctx.beginPath(); ctx.arc(dx, dy, 8, 0, Math.PI * 2); ctx.fill();
-          ctx.strokeStyle = col; ctx.lineWidth = 2; ctx.stroke();
-        }
       }
 
       ctx.save();
@@ -2801,22 +2880,21 @@
       ctx.lineWidth = 3; ctx.strokeStyle = '#fff'; ctx.stroke();
       ctx.restore();
 
-      const gx = p.x + Math.cos(p.a) * 24, gy = p.y + Math.sin(p.a) * 24;
+      const gx = p.x + Math.cos(p.aim) * 24, gy = p.y + Math.sin(p.aim) * 24;
       ctx.fillStyle = '#f8fafc';
       ctx.beginPath(); ctx.arc(gx, gy, 6, 0, Math.PI * 2); ctx.fill();
 
       ctx.fillStyle = 'rgba(0,0,0,0.65)'; ctx.fillRect(p.x - 20, p.y - 32, 40, 5);
-      ctx.fillStyle = col; ctx.fillRect(p.x - 20, p.y - 32, 40 * Math.max(0, p.hp / p.mhp), 5);
+      ctx.fillStyle = col; ctx.fillRect(p.x - 20, p.y - 32, 40 * Math.max(0, p.hp / p.maxHp), 5);
     }
 
     // Снаряды
     for (const bu of rs.bullets) {
-      const col = bu.isEnemy ? '#f43f5e' : (bu.r >= 7 ? '#fbbf24' : '#38bdf8');
-      ctx.fillStyle = col;
+      ctx.fillStyle = BULLET_COLORS[bu.colorIdx] || '#38bdf8';
       ctx.beginPath(); ctx.arc(bu.x, bu.y, bu.r, 0, Math.PI * 2); ctx.fill();
     }
 
-    // Частицы и урон
+    // Частицы и цифры урона
     for (const p of particles) {
       ctx.globalAlpha = Math.max(0, p.life / p.maxLife);
       ctx.fillStyle = p.col; ctx.beginPath(); ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2); ctx.fill();
@@ -2838,9 +2916,9 @@
       if (mx < 20 || mx > viewW - 20 || my < 20 || my > viewH - 20) {
         const ang = Math.atan2(my - viewH / 2, mx - viewW / 2);
         const ex = Math.max(36, Math.min(viewW - 36, viewW / 2 + Math.cos(ang) * (viewW / 2 - 40)));
-        const ey = Math.max(54, Math.min(viewH - 36, viewH / 2 + Math.sin(ang) * (viewH / 2 - 40)));
+        const ey = Math.max(60, Math.min(viewH - 36, viewH / 2 + Math.sin(ang) * (viewH / 2 - 40)));
         ctx.save(); ctx.translate(ex, ey); ctx.rotate(ang);
-        ctx.fillStyle = mate.dn ? '#f43f5e' : (mate.id === 1 ? '#38bdf8' : '#f59e0b');
+        ctx.fillStyle = mate.downed ? '#f43f5e' : (mate.id === 1 ? '#38bdf8' : '#fb923c');
         ctx.beginPath(); ctx.moveTo(14, 0); ctx.lineTo(-10, -9); ctx.lineTo(-10, 9); ctx.closePath(); ctx.fill();
         ctx.restore();
       }
@@ -2861,20 +2939,20 @@
 
   function drawBossTelegraph(b) {
     ctx.save();
-    if (b.stateIdx === 1) { // tele_charge
+    if (b.state === 1) { // Таран
       const ang = Math.atan2(b.aty - b.y, b.atx - b.x);
       const len = Math.hypot(b.atx - b.x, b.aty - b.y);
       const w = b.r * 1.9;
       ctx.translate(b.x, b.y); ctx.rotate(ang);
       ctx.fillStyle = 'rgba(244, 63, 94, 0.18)'; ctx.fillRect(0, -w / 2, len, w);
-      ctx.fillStyle = 'rgba(244, 63, 94, 0.42)'; ctx.fillRect(0, -w / 2, len * b.prog, w);
+      ctx.fillStyle = 'rgba(244, 63, 94, 0.44)'; ctx.fillRect(0, -w / 2, len * b.prog, w);
       ctx.strokeStyle = '#f43f5e'; ctx.lineWidth = 2; ctx.strokeRect(0, -w / 2, len, w);
-    } else if (b.stateIdx === 3) { // tele_jump
-      const rad = 130 + b.tier * 8;
+    } else if (b.state === 3) { // Прыжок
+      const rad = 132 + b.tier * 8;
       ctx.fillStyle = 'rgba(244, 63, 94, 0.18)'; ctx.beginPath(); ctx.arc(b.atx, b.aty, rad, 0, Math.PI * 2); ctx.fill();
-      ctx.fillStyle = 'rgba(244, 63, 94, 0.42)'; ctx.beginPath(); ctx.arc(b.atx, b.aty, rad * b.prog, 0, Math.PI * 2); ctx.fill();
+      ctx.fillStyle = 'rgba(244, 63, 94, 0.44)'; ctx.beginPath(); ctx.arc(b.atx, b.aty, rad * b.prog, 0, Math.PI * 2); ctx.fill();
       ctx.strokeStyle = '#f43f5e'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(b.atx, b.aty, rad, 0, Math.PI * 2); ctx.stroke();
-    } else if (b.stateIdx === 4) { // tele_fan
+    } else if (b.state === 4) { // Круговой/веерный залп
       const count = 10 + Math.min(6, b.tier * 2);
       ctx.strokeStyle = `rgba(244, 63, 94, ${0.35 + b.prog * 0.65})`;
       ctx.lineWidth = 2 + b.prog * 2;
@@ -2895,7 +2973,7 @@
 
     updateLocalInput();
     if (mode === 'solo' || mode === 'host') stepHost(dt);
-    else if (mode === 'client') stepClientPrediction(dt);
+    else if (mode === 'client') stepClient(dt);
 
     if (mode === 'host' || mode === 'client') stepNetwork(dt);
     updateVisuals(dt);
@@ -2908,6 +2986,13 @@
   function setLed(id, st) {
     const el = document.getElementById(id);
     if (el) el.className = 'led' + (st ? ' ' + st : '');
+  }
+
+  function genRoomCode() {
+    const chars = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
+    let s = '';
+    for (let i = 0; i < 4; i++) s += chars[Math.floor(Math.random() * chars.length)];
+    return s;
   }
 
   function returnToMenu() {
@@ -2929,20 +3014,22 @@
     hostOverlay.classList.remove('hidden');
     btnStartCoop.disabled = true;
 
-    const code = String(Math.floor(1000 + Math.random() * 9000));
+    const code = genRoomCode();
     hostCodeDisplay.textContent = code;
-    hostDiag.className = 'diag-log';
-    hostDiag.textContent = 'Комната ' + code + ' создана! Ожидание второго игрока...';
+    hostDiagBar.className = 'p2p-status-bar';
+    hostDiagTxt.textContent = `Комната ${code} готова. Ждём 2-го игрока...`;
+    btnHostRetryP2P.classList.add('hidden');
     setLed('hLedEmqx', 'wait'); setLed('hLedHive', 'wait'); setLed('hLedNtfy', 'wait');
 
-    Net.onStatus = (ch, st) => {
+    Net.onBrokerStatus = (ch, st) => {
       if (ch === 'emqx') setLed('hLedEmqx', st);
       if (ch === 'hive') setLed('hLedHive', st);
       if (ch === 'ntfy') setLed('hLedNtfy', st);
     };
-    Net.onDiag = (msg, cls) => {
-      hostDiag.className = 'diag-log' + (cls ? ' ' + cls : '');
-      hostDiag.textContent = msg;
+    Net.onP2PStatus = (txt, cls, showRetry) => {
+      hostDiagBar.className = 'p2p-status-bar' + (cls ? ' ' + cls : '');
+      hostDiagTxt.textContent = txt;
+      btnHostRetryP2P.classList.toggle('hidden', !showRetry);
     };
     Net.onPaired = () => { btnStartCoop.disabled = false; Sound.play('levelup'); };
     Net.start('host', code);
@@ -2955,28 +3042,31 @@
     menuOverlay.classList.add('hidden');
     joinOverlay.classList.remove('hidden');
     joinCodeInput.value = '';
-    joinDiag.className = 'diag-log';
-    joinDiag.textContent = 'Введите 4 цифры кода хоста';
+    joinDiagBar.className = 'p2p-status-bar';
+    joinDiagTxt.textContent = 'Введите 4 символа кода хоста';
+    btnJoinRetryP2P.classList.add('hidden');
     setLed('jLedEmqx', ''); setLed('jLedHive', ''); setLed('jLedNtfy', '');
     setTimeout(() => joinCodeInput.focus(), 100);
   });
 
   document.getElementById('btnConnect').addEventListener('click', () => {
-    const code = joinCodeInput.value.replace(/\D/g, '').slice(0, 4);
+    const code = joinCodeInput.value.replace(/[^a-zA-Z0-9]/g, '').toUpperCase().slice(0, 4);
+    joinCodeInput.value = code;
     if (code.length !== 4) {
-      joinDiag.className = 'diag-log err';
-      joinDiag.textContent = 'Введите ровно 4 цифры!';
+      joinDiagBar.className = 'p2p-status-bar err';
+      joinDiagTxt.textContent = 'Введите ровно 4 символа!';
       return;
     }
     setLed('jLedEmqx', 'wait'); setLed('jLedHive', 'wait'); setLed('jLedNtfy', 'wait');
-    Net.onStatus = (ch, st) => {
+    Net.onBrokerStatus = (ch, st) => {
       if (ch === 'emqx') setLed('jLedEmqx', st);
       if (ch === 'hive') setLed('jLedHive', st);
       if (ch === 'ntfy') setLed('jLedNtfy', st);
     };
-    Net.onDiag = (msg, cls) => {
-      joinDiag.className = 'diag-log' + (cls ? ' ' + cls : '');
-      joinDiag.textContent = msg;
+    Net.onP2PStatus = (txt, cls, showRetry) => {
+      joinDiagBar.className = 'p2p-status-bar' + (cls ? ' ' + cls : '');
+      joinDiagTxt.textContent = txt;
+      btnJoinRetryP2P.classList.toggle('hidden', !showRetry);
     };
     Net.onPaired = () => Sound.play('levelup');
     Net.start('client', code);
@@ -3000,12 +3090,12 @@
     Net.sendReliable({ t: 'start' });
   });
 
-  // Прямое офлайн-подключение (Offer / Answer)
+  // Офлайн Wi-Fi (код вручную)
   document.getElementById('btnGenOffer').addEventListener('click', async () => {
-    hostDiag.textContent = 'Сбор локальных Wi-Fi адресов (1.5 сек)...';
-    const sdp = await Net.initWebRTCHost(false);
+    hostDiagTxt.textContent = 'Сбор Wi-Fi адресов (1.5 сек)...';
+    const sdp = await Net.startWebRTCHost(false);
     document.getElementById('hostOfferOut').value = encodeManual(sdp);
-    hostDiag.textContent = 'Offer готов! Скопируйте и отправьте гостю.';
+    hostDiagTxt.textContent = 'Offer готов! Отправьте его гостю.';
   });
   document.getElementById('btnCopyOffer').addEventListener('click', () => {
     const v = document.getElementById('hostOfferOut').value;
@@ -3014,22 +3104,22 @@
   document.getElementById('btnApplyAnswer').addEventListener('click', async () => {
     try {
       await Net.applyAnswer(decodeManual(document.getElementById('hostAnswerIn').value));
-      hostDiag.textContent = 'Answer принят, установка прямого соединения...';
+      hostDiagTxt.textContent = 'Answer принят, соединяем...';
     } catch (_) {
-      hostDiag.className = 'diag-log err';
-      hostDiag.textContent = 'Неверный формат Answer-кода!';
+      hostDiagBar.className = 'p2p-status-bar err';
+      hostDiagTxt.textContent = 'Неверный формат Answer!';
     }
   });
 
   document.getElementById('btnGenAnswer').addEventListener('click', async () => {
     try {
-      joinDiag.textContent = 'Обработка Offer и сбор Wi-Fi адресов...';
+      joinDiagTxt.textContent = 'Обработка Offer и сбор Wi-Fi адресов...';
       const ans = await Net.acceptOfferAndAnswer(decodeManual(document.getElementById('joinOfferIn').value), false);
       document.getElementById('joinAnswerOut').value = encodeManual(ans);
-      joinDiag.textContent = 'Answer готов! Скопируйте и отправьте хосту.';
+      joinDiagTxt.textContent = 'Answer готов! Отправьте его хосту.';
     } catch (_) {
-      joinDiag.className = 'diag-log err';
-      joinDiag.textContent = 'Неверный формат Offer-кода!';
+      joinDiagBar.className = 'p2p-status-bar err';
+      joinDiagTxt.textContent = 'Неверный формат Offer!';
     }
   });
   document.getElementById('btnCopyAnswer').addEventListener('click', () => {
@@ -3055,12 +3145,15 @@
     e.currentTarget.textContent = Sound.enabled ? '🔊' : '🔇';
   });
 
-  document.getElementById('fsBtn').addEventListener('click', () => {
-    if (!document.fullscreenElement) {
-      document.documentElement.requestFullscreen && document.documentElement.requestFullscreen().catch(() => {});
-    } else {
-      document.exitFullscreen && document.exitFullscreen().catch(() => {});
-    }
+  document.getElementById('fsBtn').addEventListener('click', async () => {
+    try {
+      if (!document.fullscreenElement) {
+        if (document.documentElement.requestFullscreen) await document.documentElement.requestFullscreen();
+        if (screen.orientation && screen.orientation.lock) await screen.orientation.lock('landscape').catch(() => {});
+      } else {
+        await document.exitFullscreen();
+      }
+    } catch (_) {}
   });
 
   window.onload = () => requestAnimationFrame(loop);
